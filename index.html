@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stocks Agent — Tokenized Stock Research on Base</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">◈</div>
+    <div>
+      <h1>Stocks Agent</h1>
+      <p class="tagline">An AI research agent for tokenized stocks on Base</p>
+    </div>
+  </div>
+  <div class="live">
+    <span class="pulse"></span> LIVE
+    <span class="gen" id="genTime">loading…</span>
+  </div>
+</header>
+
+<main>
+  <section class="stats">
+    <div class="stat"><div class="num" id="cListed">–</div><div class="lbl">tokenized stocks listed</div></div>
+    <div class="stat"><div class="num" id="cTrading">–</div><div class="lbl">trading on Base DEXs</div></div>
+    <div class="stat"><div class="num" id="cWatch">–</div><div class="lbl">listed, not trading yet</div></div>
+    <div class="stat"><div class="num" id="cTop">–</div><div class="lbl">top agent score</div></div>
+  </section>
+
+  <section class="ask">
+    <label for="q">Ask the agent about any tokenized stock</label>
+    <input id="q" type="text" placeholder="Try NVDA, AAPL, Anthropic, Tesla…" autocomplete="off">
+    <p class="hint">The agent reads live onchain data and writes a research brief for every stock — no trading, research only.</p>
+  </section>
+
+  <section class="movers">
+    <div class="mover-card">
+      <h3>▲ Top gainers · 24h</h3>
+      <ul id="gainers"></ul>
+    </div>
+    <div class="mover-card">
+      <h3>▼ Top losers · 24h</h3>
+      <ul id="losers"></ul>
+    </div>
+    <div class="mover-card">
+      <h3>◆ Most active · 24h volume</h3>
+      <ul id="active"></ul>
+    </div>
+  </section>
+
+  <section class="board">
+    <div class="section-head">
+      <h2>Agent ranking — live tokenized stocks</h2>
+      <p>Score 0–100 = Liquidity + Activity + Momentum + Adoption + Fair value (20 each). Click any row for the full research brief.</p>
+    </div>
+    <table id="rankTable">
+      <thead>
+        <tr>
+          <th data-sort="rank">#</th>
+          <th data-sort="symbol">Stock</th>
+          <th data-sort="price">Price</th>
+          <th data-sort="chg24">24h</th>
+          <th data-sort="vol24">Vol 24h</th>
+          <th data-sort="liq">Liquidity</th>
+          <th data-sort="supply">Supply</th>
+          <th data-sort="score">Agent score</th>
+          <th data-sort="verdict">Verdict</th>
+        </tr>
+      </thead>
+      <tbody id="rankBody"></tbody>
+    </table>
+    <p class="empty" id="noResults" hidden>No stock matches that search — try a symbol (NVDAc) or a company name.</p>
+  </section>
+
+  <section class="board">
+    <div class="section-head">
+      <h2>Watchlist — listed, not trading yet</h2>
+      <p id="watchNote">These tokens are listed by Coinbase but have no DEX pair yet. The agent keeps them on watch by minted supply and tenure.</p>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Stock</th><th>Sector</th><th>Minted supply</th><th>Days live</th><th>Multiplier</th><th>Status</th></tr>
+      </thead>
+      <tbody id="watchBody"></tbody>
+    </table>
+  </section>
+
+  <section class="method">
+    <h2>How the agent thinks</h2>
+    <p id="methodText"></p>
+    <p class="sources" id="sourcesText"></p>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Research only.</strong> Stocks Agent performs paper / simulated analysis. It does not trade, does not execute onchain transactions, and does not enable trading for any user. Not financial advice. Tokenized stocks are issued by Coinbase Onchain SPV Ltd (ADGM); prices shown are live DEX prices on Base and may differ from the underlying share price.</p>
+  <p>Built for the Base Stocks Maxxing Builder Quest — Agentic Stock Finance track. Data refreshes on every agent run.</p>
+</footer>
+
+<!-- detail drawer -->
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" hidden>
+  <button class="close" id="drawerClose">✕</button>
+  <div id="drawerBody"></div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>

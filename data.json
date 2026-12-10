@@ -1,0 +1,5642 @@
+{
+ "generated_at_utc": "2026-12-09 10:25 UTC",
+ "generated_at_cst": "2026-12-09 10:25",
+ "counts": {
+  "listed": 478,
+  "trading": 63,
+  "watchlist": 415
+ },
+ "live": [
+  {
+   "rank": 1,
+   "symbol": "NVDAc",
+   "name": "NVIDIA Corporation",
+   "contract": "0xb20000000000000000000078ee7ce2fE4908108C",
+   "isin": "US67066G1040",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/1fee9b7a44e800d438dd9d96c3283e05784c925c2c871a48ff735950740b551a.png",
+   "price": 128.59,
+   "chg24": -3.28,
+   "chg6": -0.04,
+   "chg1": -0.39,
+   "vol24": 27005957.63,
+   "vol6": 6043177.22,
+   "liq": 4179880.78,
+   "txns24": 19650,
+   "fdv": 12831200,
+   "mcap": 10508700,
+   "supply": 99783.42319405,
+   "multiplier": 1.0005379395763694,
+   "tenure": 119,
+   "underlying": 129.86,
+   "underlying_chg": -0.772,
+   "premium": -0.9779762821500171,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+   "score": 81.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 20.0,
+     "detail": "$4.18M on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 19.5,
+     "detail": "$27.01M vol / 19,650 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.9,
+     "detail": "-3.28% 24h / -0.04% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 13.3,
+     "detail": "99,783 minted \u00b7 119d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.98% vs underlying"
+    }
+   ],
+   "verdict": "Strong",
+   "vclass": "strong",
+   "thesis": "NVIDIA Corporation (NVDAc) scores 82/100 \u2014 strong. Price $128.59 (-3.28% 24h) on $27.01M of daily volume and $4.18M liquidity.",
+   "bulls": [
+    "Deep onchain liquidity ($4.18M) \u2014 sizeable orders can fill with limited slippage.",
+    "Heavy 24h volume ($27.01M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Token tracks the underlying tightly (-0.98% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -3.28% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 2,
+   "symbol": "GOOGLc",
+   "name": "Alphabet Inc.",
+   "contract": "0xb2000000000000000000002D0BA3164cc74f58B7",
+   "isin": "US02079K3059",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/0e80e31df40f7c42b49a3c7f6d23c6351625d73f235aeb69006ddee9221702b0.png",
+   "price": 282.85,
+   "chg24": -2.11,
+   "chg6": 0.15,
+   "chg1": 0.07,
+   "vol24": 10561359.06,
+   "vol6": 2337116.57,
+   "liq": 1798464.03,
+   "txns24": 7877,
+   "fdv": 10802351,
+   "mcap": 10729120,
+   "supply": 38190.94674754,
+   "multiplier": 1.0003771186767842,
+   "tenure": 119,
+   "underlying": 284.55,
+   "underlying_chg": -1.112,
+   "premium": -0.5974345457740227,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+   "score": 78.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 18.9,
+     "detail": "$1.80M on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.2,
+     "detail": "$10.56M vol / 7,877 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.3,
+     "detail": "-2.11% 24h / +0.15% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 12.4,
+     "detail": "38,191 minted \u00b7 119d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.60% vs underlying"
+    }
+   ],
+   "verdict": "Strong",
+   "vclass": "strong",
+   "thesis": "Alphabet Inc. (GOOGLc) scores 79/100 \u2014 strong. Price $282.85 (-2.11% 24h) on $10.56M of daily volume and $1.80M liquidity.",
+   "bulls": [
+    "Deep onchain liquidity ($1.80M) \u2014 sizeable orders can fill with limited slippage.",
+    "Heavy 24h volume ($10.56M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Token tracks the underlying tightly (-0.60% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -2.11% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 3,
+   "symbol": "METAc",
+   "name": "Meta Platforms Inc.",
+   "contract": "0xb2000000000000000000008bC8786B856E61707C",
+   "isin": "US30303M1027",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/1cedbfb3caee9498470945ff5041715b8c90921d904b3567a43bc4df82069e66.png",
+   "price": 654.87,
+   "chg24": -0.42,
+   "chg6": 0.42,
+   "chg1": 0.3,
+   "vol24": 12861651.43,
+   "vol6": 2580085.07,
+   "liq": 1148971.3,
+   "txns24": 9946,
+   "fdv": 5999659,
+   "mcap": 6000314,
+   "supply": 9161.46854661,
+   "multiplier": 1.0003137922895982,
+   "tenure": 119,
+   "underlying": 660.62,
+   "underlying_chg": 1.54,
+   "premium": -0.8703944779146822,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+   "score": 78.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 18.3,
+     "detail": "$1.15M on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.5,
+     "detail": "$12.86M vol / 9,946 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "-0.42% 24h / +0.42% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 11.2,
+     "detail": "9,161 minted \u00b7 119d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.87% vs underlying"
+    }
+   ],
+   "verdict": "Strong",
+   "vclass": "strong",
+   "thesis": "Meta Platforms Inc. (METAc) scores 78/100 \u2014 strong. Price $654.87 (-0.42% 24h) on $12.86M of daily volume and $1.15M liquidity.",
+   "bulls": [
+    "Deep onchain liquidity ($1.15M) \u2014 sizeable orders can fill with limited slippage.",
+    "Heavy 24h volume ($12.86M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Token tracks the underlying tightly (-0.87% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -0.42% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 4,
+   "symbol": "AMZNc",
+   "name": "Amazon.com Inc.",
+   "contract": "0xb200000000000000000000d9192b6B456483C2E8",
+   "isin": "US0231351067",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/06d3c2cac2c89e3a8bc4b2fe40ff259f104b55244321dea400e44b22f215896b.png",
+   "price": 257.58,
+   "chg24": 0.69,
+   "chg6": 0.24,
+   "chg1": 0.08,
+   "vol24": 10642980.66,
+   "vol6": 2613289.04,
+   "liq": 1609580.88,
+   "txns24": 7226,
+   "fdv": 2672817,
+   "mcap": 2672817,
+   "supply": 10376.50295316,
+   "multiplier": 1,
+   "tenure": 97,
+   "underlying": 259.43,
+   "underlying_chg": 1.634,
+   "premium": -0.7131018001002243,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+   "score": 77.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 18.7,
+     "detail": "$1.61M on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.2,
+     "detail": "$10.64M vol / 7,226 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.3,
+     "detail": "+0.69% 24h / +0.24% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 10.7,
+     "detail": "10,377 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.71% vs underlying"
+    }
+   ],
+   "verdict": "Strong",
+   "vclass": "strong",
+   "thesis": "Amazon.com Inc. (AMZNc) scores 78/100 \u2014 strong. Price $257.58 (+0.69% 24h) on $10.64M of daily volume and $1.61M liquidity.",
+   "bulls": [
+    "Deep onchain liquidity ($1.61M) \u2014 sizeable orders can fill with limited slippage.",
+    "Heavy 24h volume ($10.64M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+0.69%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 5,
+   "symbol": "ANTc",
+   "name": "Anthropic, PBC",
+   "contract": "0xb20000000000000000000016e38FD364d271Ba28",
+   "isin": "US03703U1079",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/8ab0b05f5367f9125e4c94b1c792d6c31c784dddeb42a3fcbf93b242e8f8645d.png",
+   "price": 115.79,
+   "chg24": -0.46,
+   "chg6": 1.39,
+   "chg1": 1.41,
+   "vol24": 12572828.17,
+   "vol6": 2252034.49,
+   "liq": 709210.52,
+   "txns24": 19223,
+   "fdv": 1551715,
+   "mcap": 1551715,
+   "supply": 13451.20604429,
+   "multiplier": 1,
+   "tenure": 20,
+   "underlying": 116.8,
+   "underlying_chg": 0.968,
+   "premium": -0.8647260273972557,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x599c4225fe90214795a0be228d20d7680f8ced15",
+   "score": 75.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 17.7,
+     "detail": "$709.2K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.8,
+     "detail": "$12.57M vol / 19,223 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.3,
+     "detail": "-0.46% 24h / +1.39% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.8,
+     "detail": "13,451 minted \u00b7 20d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.86% vs underlying"
+    }
+   ],
+   "verdict": "Strong",
+   "vclass": "strong",
+   "thesis": "Anthropic, PBC (ANTc) scores 76/100 \u2014 strong. Price $115.79 (-0.46% 24h) on $12.57M of daily volume and $709.2K liquidity.",
+   "bulls": [
+    "Live liquidity of $709.2K on Base DEXs.",
+    "Heavy 24h volume ($12.57M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Token tracks the underlying tightly (-0.86% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -0.46% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 6,
+   "symbol": "AAPLc",
+   "name": "Apple Inc.",
+   "contract": "0xb200000000000000000000C2e324d24d7eEcd1fb",
+   "isin": "US0378331005",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/873819f4b14efe44b94abecbc8e8864d2998163abd0ca55b449ee6eb07d0d94c.png",
+   "price": 352.65,
+   "chg24": 1.12,
+   "chg6": null,
+   "chg1": 0.05,
+   "vol24": 3312352.41,
+   "vol6": 692831.93,
+   "liq": 358110.79,
+   "txns24": 3975,
+   "fdv": 2080941,
+   "mcap": 2080941,
+   "supply": 5902.22161108,
+   "multiplier": 1.0005003893019802,
+   "tenure": 119,
+   "underlying": 354.05,
+   "underlying_chg": 1.313,
+   "premium": -0.39542437508827133,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+   "score": 74.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.8,
+     "detail": "$358.1K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.9,
+     "detail": "$3.31M vol / 3,975 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.4,
+     "detail": "+1.12% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 10.8,
+     "detail": "5,902 minted \u00b7 119d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.40% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Apple Inc. (AAPLc) scores 75/100 \u2014 watch. Price $352.65 (+1.12% 24h) on $3.31M of daily volume and $358.1K liquidity.",
+   "bulls": [
+    "Live liquidity of $358.1K on Base DEXs.",
+    "Heavy 24h volume ($3.31M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+1.12%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 7,
+   "symbol": "SPCXc",
+   "name": "Space Exploration Technologies Corp.",
+   "contract": "0xb2000000000000000000007b9fcbd005511aCBd5",
+   "isin": "US84615Q1031",
+   "sector": "Industrials",
+   "icon": "https://metadata.coinbase.com/equity_icons/79fa65beabbe27c7b84a38b8f67a492793a0c203a5312c8feddc23e4b7c66b79.png",
+   "price": 131.92,
+   "chg24": 0.89,
+   "chg6": -0.56,
+   "chg1": 0.04,
+   "vol24": 10086026.5,
+   "vol6": 2413269.92,
+   "liq": 967871.24,
+   "txns24": 14650,
+   "fdv": 4446913,
+   "mcap": 4446913,
+   "supply": 33707.97469243,
+   "multiplier": 1,
+   "tenure": 97,
+   "underlying": 135.125,
+   "underlying_chg": 5.402,
+   "premium": -2.3718778908418225,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "score": 73.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 18.1,
+     "detail": "$967.9K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.5,
+     "detail": "$10.09M vol / 14,650 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.1,
+     "detail": "+0.89% 24h / -0.56% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 11.7,
+     "detail": "33,708 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.37% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Space Exploration Technologies Corp. (SPCXc) scores 73/100 \u2014 watch. Price $131.92 (+0.89% 24h) on $10.09M of daily volume and $967.9K liquidity.",
+   "bulls": [
+    "Live liquidity of $967.9K on Base DEXs.",
+    "Heavy 24h volume ($10.09M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+0.89%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 8,
+   "symbol": "HOODc",
+   "name": "Robinhood Markets, Inc.",
+   "contract": "0xb2000000000000000000006F944897540579D3f2",
+   "isin": "US7707001027",
+   "sector": "Financials",
+   "icon": "https://metadata.coinbase.com/equity_icons/82d198cb98731cba0ce74c93cbb9bf9a2788182a335de038c3b926a56f5461f1.png",
+   "price": 69.84,
+   "chg24": -0.14,
+   "chg6": 2.3,
+   "chg1": 1.03,
+   "vol24": 2363367.04,
+   "vol6": 583544.34,
+   "liq": 265294.08,
+   "txns24": 7267,
+   "fdv": 393893,
+   "mcap": 393893,
+   "supply": 5621.77914644,
+   "multiplier": 1,
+   "tenure": 29,
+   "underlying": 69.38,
+   "underlying_chg": 0.42,
+   "premium": 0.6630152781781584,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
+   "score": 72.3,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$265.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.9,
+     "detail": "$2.36M vol / 7,267 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.7,
+     "detail": "-0.14% 24h / +2.30% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.3,
+     "detail": "5,622 minted \u00b7 29d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.66% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Robinhood Markets, Inc. (HOODc) scores 72/100 \u2014 watch. Price $69.84 (-0.14% 24h) on $2.36M of daily volume and $265.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $265.3K on Base DEXs.",
+    "Heavy 24h volume ($2.36M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Token tracks the underlying tightly (+0.66% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -0.14% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 9,
+   "symbol": "NFLXc",
+   "name": "Netflix Inc",
+   "contract": "0xb20000000000000000000058B8c947e44011dFE6",
+   "isin": "US64110L1061",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/a05b651716324c9658fa72b80f6a0c75345326792d50b047eee01d3b631e16a5.png",
+   "price": 59.2,
+   "chg24": 0.2,
+   "chg6": -0.05,
+   "chg1": 0.04,
+   "vol24": 1235078.75,
+   "vol6": 253219.91,
+   "liq": 269742.48,
+   "txns24": 2383,
+   "fdv": 428934,
+   "mcap": 428934,
+   "supply": 7067.89281035,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 59.46,
+   "underlying_chg": 0.814,
+   "premium": -0.4372687521022489,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+   "score": 72.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$269.7K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 15.8,
+     "detail": "$1.24M vol / 2,383 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "+0.20% 24h / -0.05% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.8,
+     "detail": "7,068 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.44% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Netflix Inc (NFLXc) scores 72/100 \u2014 watch. Price $59.20 (+0.20% 24h) on $1.24M of daily volume and $269.7K liquidity.",
+   "bulls": [
+    "Live liquidity of $269.7K on Base DEXs.",
+    "Heavy 24h volume ($1.24M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+0.20%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 10,
+   "symbol": "TTWOc",
+   "name": "Take-Two Interactive Software, Inc.",
+   "contract": "0xB200000000000000000000f720C26062Bc3067Da",
+   "isin": "US8740541094",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/ab6469891e1953bb08c7576e4f7536d79bcf36d45b3893c669ada2d928e940bb.png",
+   "price": 236.39,
+   "chg24": 2.06,
+   "chg6": 0.18,
+   "chg1": -0.18,
+   "vol24": 1782493.33,
+   "vol6": 493304.86,
+   "liq": 268746.13,
+   "txns24": 3265,
+   "fdv": 372917,
+   "mcap": 372917,
+   "supply": 1577.49630254,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 237.24,
+   "underlying_chg": 2.245,
+   "premium": -0.3582869667847044,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x18907cae5a9c7b45f85c5d2e1f7508c27c134f83",
+   "score": 71.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$268.7K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.3,
+     "detail": "$1.78M vol / 3,265 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.7,
+     "detail": "+2.06% 24h / +0.18% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.4,
+     "detail": "1,577 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.36% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Take-Two Interactive Software, Inc. (TTWOc) scores 72/100 \u2014 watch. Price $236.39 (+2.06% 24h) on $1.78M of daily volume and $268.7K liquidity.",
+   "bulls": [
+    "Live liquidity of $268.7K on Base DEXs.",
+    "Heavy 24h volume ($1.78M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+2.06%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 11,
+   "symbol": "MSFTc",
+   "name": "Microsoft Corporation",
+   "contract": "0xB200000000000000000000Ab99cFa739E253872B",
+   "isin": "US5949181045",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/e90930ade985016f48816c6bd9fd1e8274b28507f4833881b3a16c77c2a3e2e7.png",
+   "price": 471.28,
+   "chg24": 2.26,
+   "chg6": 0.24,
+   "chg1": 0.1,
+   "vol24": 4319004.58,
+   "vol6": 1107962.68,
+   "liq": 405833.53,
+   "txns24": 5801,
+   "fdv": 1220987,
+   "mcap": 1220987,
+   "supply": 2590.78598589,
+   "multiplier": 1,
+   "tenure": 97,
+   "underlying": 476.88,
+   "underlying_chg": 3.993,
+   "premium": -1.1742996141587025,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x2740c0faab738f6e346e545fde02aef9b1a01ee7",
+   "score": 69.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.9,
+     "detail": "$405.8K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 17.3,
+     "detail": "$4.32M vol / 5,801 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.8,
+     "detail": "+2.26% 24h / +0.24% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.5,
+     "detail": "2,591 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.17% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Microsoft Corporation (MSFTc) scores 70/100 \u2014 watch. Price $471.28 (+2.26% 24h) on $4.32M of daily volume and $405.8K liquidity.",
+   "bulls": [
+    "Live liquidity of $405.8K on Base DEXs.",
+    "Heavy 24h volume ($4.32M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+2.26%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 12,
+   "symbol": "TSLAc",
+   "name": "Tesla Inc.",
+   "contract": "0xb2000000000000000000001e800a7f5189430cD0",
+   "isin": "US88160R1014",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/a3b67028295d0e9fa3182c867b8a9afed5ebcbd8c012de3a46e160ae5e490980.png",
+   "price": 357.68,
+   "chg24": -1.39,
+   "chg6": -0.22,
+   "chg1": -0.13,
+   "vol24": 5136643.69,
+   "vol6": 1249400.94,
+   "liq": 338744.62,
+   "txns24": 10174,
+   "fdv": 2341368,
+   "mcap": 2341368,
+   "supply": 6545.82932772,
+   "multiplier": 1,
+   "tenure": 97,
+   "underlying": 364.7,
+   "underlying_chg": -0.929,
+   "premium": -1.9248697559637984,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x7a33000372f3f028f074182ccb9d16cbeefbf920",
+   "score": 69.2,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.7,
+     "detail": "$338.7K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 17.8,
+     "detail": "$5.14M vol / 10,174 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.5,
+     "detail": "-1.39% 24h / -0.22% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 10.3,
+     "detail": "6,546 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.92% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Tesla Inc. (TSLAc) scores 69/100 \u2014 watch. Price $357.68 (-1.39% 24h) on $5.14M of daily volume and $338.7K liquidity.",
+   "bulls": [
+    "Live liquidity of $338.7K on Base DEXs.",
+    "Heavy 24h volume ($5.14M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Wide onchain float (6,546 tokens minted)."
+   ],
+   "bears": [
+    "Down -1.39% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 13,
+   "symbol": "MSTRc",
+   "name": "Strategy Inc.",
+   "contract": "0xb2000000000000000000004884b426556b92883d",
+   "isin": "US5949724083",
+   "sector": "Financials",
+   "icon": "https://metadata.coinbase.com/equity_icons/496024423dd795f8b547ffa0668f12a1e6bf09af247534754546a1a6661c7969.png",
+   "price": 66.51,
+   "chg24": 2.56,
+   "chg6": 4.65,
+   "chg1": 1.38,
+   "vol24": 4692120.54,
+   "vol6": 919825.03,
+   "liq": 436961.29,
+   "txns24": 7189,
+   "fdv": 1897498,
+   "mcap": 1897498,
+   "supply": 28446.97804302,
+   "multiplier": 1,
+   "tenure": 97,
+   "underlying": 64.4,
+   "underlying_chg": -1.03,
+   "premium": 3.276397515527951,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x988b949de9d3a3d2172f22c19694c7a5148c9e87",
+   "score": 68.5,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 17.0,
+     "detail": "$437.0K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 17.5,
+     "detail": "$4.69M vol / 7,189 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 12.4,
+     "detail": "+2.56% 24h / +4.65% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 11.6,
+     "detail": "28,447 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 10,
+     "detail": "+3.28% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Strategy Inc. (MSTRc) scores 69/100 \u2014 watch. Price $66.51 (+2.56% 24h) on $4.69M of daily volume and $437.0K liquidity.",
+   "bulls": [
+    "Live liquidity of $437.0K on Base DEXs.",
+    "Heavy 24h volume ($4.69M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+2.56%)."
+   ],
+   "bears": [
+    "Trading at a 3.28% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 14,
+   "symbol": "CRCLc",
+   "name": "Circle Internet Group Inc.",
+   "contract": "0xB20000000000000000000019f6E7C675b73C2e4D",
+   "isin": "US1725731079",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/f217835f2637739f460cc9335a59ec96011c1b9510a40cee3243aeef50eb7a45.png",
+   "price": 47.51,
+   "chg24": 3.22,
+   "chg6": 3.2,
+   "chg1": 1.26,
+   "vol24": 832675.56,
+   "vol6": 112633.83,
+   "liq": 262948.88,
+   "txns24": 5756,
+   "fdv": 213251,
+   "mcap": 213251,
+   "supply": 4466.19969262,
+   "multiplier": 1,
+   "tenure": 44,
+   "underlying": 46.42,
+   "underlying_chg": 1.865,
+   "premium": 2.34812580784145,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x294666ad6a415e8c33af801225c04079bb4f1133",
+   "score": 68.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$262.9K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.0,
+     "detail": "$832.7K vol / 5,756 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 12.1,
+     "detail": "+3.22% 24h / +3.20% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.5,
+     "detail": "4,466 minted \u00b7 44d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "+2.35% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Circle Internet Group Inc. (CRCLc) scores 68/100 \u2014 watch. Price $47.51 (+3.22% 24h) on $832.7K of daily volume and $262.9K liquidity.",
+   "bulls": [
+    "Live liquidity of $262.9K on Base DEXs.",
+    "Positive 24h momentum (+3.22%).",
+    "Wide onchain float (4,466 tokens minted)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 15,
+   "symbol": "PLTRc",
+   "name": "Palantir Technologies Inc.",
+   "contract": "0xb2000000000000000000007d16372840dF4dAbbe",
+   "isin": "US69608A1088",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/cb8ee560fcd2d52473592e8dbbe3ab4f3e75f4732405a1acbfff8dfc652dd602.png",
+   "price": 181.5,
+   "chg24": 1.51,
+   "chg6": -0.04,
+   "chg1": 0.02,
+   "vol24": 1845706.89,
+   "vol6": 428346.47,
+   "liq": 331764.45,
+   "txns24": 7043,
+   "fdv": 531059,
+   "mcap": 531059,
+   "supply": 2914.91744887,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 184.42,
+   "underlying_chg": 3.863,
+   "premium": -1.5833423706756222,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xa0473ced0cd1bfb857e3e04b5fa4b6af18c5e44d",
+   "score": 67.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.7,
+     "detail": "$331.8K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.7,
+     "detail": "$1.85M vol / 7,043 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.5,
+     "detail": "+1.51% 24h / -0.04% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.0,
+     "detail": "2,915 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.58% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Palantir Technologies Inc. (PLTRc) scores 68/100 \u2014 watch. Price $181.50 (+1.51% 24h) on $1.85M of daily volume and $331.8K liquidity.",
+   "bulls": [
+    "Live liquidity of $331.8K on Base DEXs.",
+    "Heavy 24h volume ($1.85M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Positive 24h momentum (+1.51%)."
+   ],
+   "bears": [
+    "No major red flags in the live data \u2014 the main risk is the tokenized-stock structure itself (custody, issuer, regulation)."
+   ]
+  },
+  {
+   "rank": 16,
+   "symbol": "ORCLc",
+   "name": "Oracle Corporation",
+   "contract": "0xb200000000000000000000347AFbA223D7B6b63C",
+   "isin": "US68389X1054",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/37fc406ca612c0231f6aba50bdcb1e8057958a075da45d718723986b8ddffd98.png",
+   "price": 95.44,
+   "chg24": -0.76,
+   "chg6": 0.17,
+   "chg1": 0.35,
+   "vol24": 3235128.85,
+   "vol6": 547386.42,
+   "liq": 264689.46,
+   "txns24": 8115,
+   "fdv": 321344,
+   "mcap": 321344,
+   "supply": 3366.678043,
+   "multiplier": 1.0000399883233386,
+   "tenure": 72,
+   "underlying": 97.18,
+   "underlying_chg": 2.511,
+   "premium": -1.7904918707553064,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x62b5452e80e50b047dcf6dd3fb6a1d266c678eb5",
+   "score": 67.5,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$264.7K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 17.3,
+     "detail": "$3.24M vol / 8,115 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.8,
+     "detail": "-0.76% 24h / +0.17% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.0,
+     "detail": "3,367 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.79% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Oracle Corporation (ORCLc) scores 67/100 \u2014 watch. Price $95.44 (-0.76% 24h) on $3.24M of daily volume and $264.7K liquidity.",
+   "bulls": [
+    "Live liquidity of $264.7K on Base DEXs.",
+    "Heavy 24h volume ($3.24M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Wide onchain float (3,367 tokens minted)."
+   ],
+   "bears": [
+    "Down -0.76% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 17,
+   "symbol": "HIMSc",
+   "name": "Hims & Hers Health, Inc.",
+   "contract": "0xB20000000000000000000043a599976181Bcf336",
+   "isin": "US4330001060",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/c5c723e9033c85cb8ee016a0674a3e1bdc0b2d3027a86aeb8108895479f22a3b.png",
+   "price": 14.091,
+   "chg24": -3.84,
+   "chg6": null,
+   "chg1": 0.03,
+   "vol24": 1854076.27,
+   "vol6": 388965.49,
+   "liq": 262932.01,
+   "txns24": 4489,
+   "fdv": 281195,
+   "mcap": 281195,
+   "supply": 19954.65348071,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 14.24,
+   "underlying_chg": -1.725,
+   "premium": -1.0463483146067487,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x41d7793faa4ca181b6f021423ff3f9015c00b2ff",
+   "score": 67.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.4,
+     "detail": "$262.9K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.5,
+     "detail": "$1.85M vol / 4,489 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.7,
+     "detail": "-3.84% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 10.6,
+     "detail": "19,955 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.05% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Hims & Hers Health, Inc. (HIMSc) scores 67/100 \u2014 watch. Price $14.09 (-3.84% 24h) on $1.85M of daily volume and $262.9K liquidity.",
+   "bulls": [
+    "Live liquidity of $262.9K on Base DEXs.",
+    "Heavy 24h volume ($1.85M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Wide onchain float (19,955 tokens minted)."
+   ],
+   "bears": [
+    "Down -3.84% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 18,
+   "symbol": "MUc",
+   "name": "Micron Technology Inc.",
+   "contract": "0xb200000000000000000000Fd2f87532B90095211",
+   "isin": "US5951121038",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/25fc96eaeae0e9dc2490307a8cae3d153045c29caff8b90679abea6dcfcf7d95.png",
+   "price": 650.84,
+   "chg24": -5.84,
+   "chg6": -0.26,
+   "chg1": -0.31,
+   "vol24": 5447889.01,
+   "vol6": 1291464.61,
+   "liq": 469332.4,
+   "txns24": 18949,
+   "fdv": 1109487,
+   "mcap": 1109487,
+   "supply": 1704.69910752,
+   "multiplier": 1.0001006811764792,
+   "tenure": 76,
+   "underlying": 665.15,
+   "underlying_chg": -1.913,
+   "premium": -2.1513944223107484,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x41e21950362b1014bc629252ecfff8fca5f1646c",
+   "score": 66.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 17.1,
+     "detail": "$469.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 18.2,
+     "detail": "$5.45M vol / 18,949 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.0,
+     "detail": "-5.84% 24h / -0.26% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.5,
+     "detail": "1,705 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.15% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Micron Technology Inc. (MUc) scores 67/100 \u2014 watch. Price $650.84 (-5.84% 24h) on $5.45M of daily volume and $469.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $469.3K on Base DEXs.",
+    "Heavy 24h volume ($5.45M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Trading at a 2.15% discount to the underlying share \u2014 a value entry on paper."
+   ],
+   "bears": [
+    "Down -5.84% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 19,
+   "symbol": "SKHYc",
+   "name": "SK hynix Inc.",
+   "contract": "0xb200000000000000000000187f7071D6E321a7d2",
+   "isin": "US78392B2060",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/d60ca6d297c51ce1dbab713c3ea1fd66f0ff0c79f48b8958521ec7b01f67cabe.png",
+   "price": 126.69,
+   "chg24": -2.36,
+   "chg6": -0.54,
+   "chg1": 0.47,
+   "vol24": 169642.75,
+   "vol6": 19074.54,
+   "liq": 66525.33,
+   "txns24": 5190,
+   "fdv": 309228,
+   "mcap": 309228,
+   "supply": 2440.7041319,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 127.75,
+   "underlying_chg": 2.471,
+   "premium": -0.8297455968688916,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xebc746a47ebb274de1dbdc9a465e6c5c2301c5da",
+   "score": 66.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 14.6,
+     "detail": "$66.5K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 14.6,
+     "detail": "$169.6K vol / 5,190 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.0,
+     "detail": "-2.36% 24h / -0.54% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.4,
+     "detail": "2,441 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.83% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "SK hynix Inc. (SKHYc) scores 67/100 \u2014 watch. Price $126.69 (-2.36% 24h) on $169.6K of daily volume and $66.5K liquidity.",
+   "bulls": [
+    "Live liquidity of $66.5K on Base DEXs.",
+    "Token tracks the underlying tightly (-0.83% vs the share) \u2014 no meaningful premium.",
+    "Wide onchain float (2,441 tokens minted)."
+   ],
+   "bears": [
+    "Down -2.36% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($66.5K) \u2014 larger orders will move the price."
+   ]
+  },
+  {
+   "rank": 20,
+   "symbol": "LLYc",
+   "name": "Eli Lilly & Co",
+   "contract": "0xB200000000000000000000f1a0F91e34892E4718",
+   "isin": "US5324571083",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/0b4d7572da33930f741d650ba269e4d324ad584b760fa3e2319b4112798168a8.png",
+   "price": 1432.48,
+   "chg24": 0.3,
+   "chg6": 0.53,
+   "chg1": 0.07,
+   "vol24": 89529,
+   "vol6": 5412.06,
+   "liq": 225326.2,
+   "txns24": 645,
+   "fdv": 235476,
+   "mcap": 235476,
+   "supply": 164.38290109,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 1424.1,
+   "underlying_chg": -0.311,
+   "premium": 0.5884418229056942,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x2b7ee4623ec6afbc1e587b2668c0ed8f3ff44949",
+   "score": 65.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.2,
+     "detail": "$225.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 12.9,
+     "detail": "$89.5K vol / 645 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.3,
+     "detail": "+0.30% 24h / +0.53% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.5,
+     "detail": "164 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.59% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Eli Lilly & Co (LLYc) scores 66/100 \u2014 watch. Price $1,432.48 (+0.30% 24h) on $89.5K of daily volume and $225.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $225.3K on Base DEXs.",
+    "Positive 24h momentum (+0.30%).",
+    "Token tracks the underlying tightly (+0.59% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Low 24h volume ($89.5K) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 21,
+   "symbol": "AMDc",
+   "name": "Advanced Micro Devices, Inc.",
+   "contract": "0xB2000000000000000000000d8Ce462E99ee7A47B",
+   "isin": "US0079031078",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/15a01962474463e33042583faa6ddaa2ca493101d56d49337b8f7530ecf10a50.png",
+   "price": 411.13,
+   "chg24": -6.4,
+   "chg6": -0.21,
+   "chg1": 0.05,
+   "vol24": 3872880.2,
+   "vol6": 917113.59,
+   "liq": 325705.32,
+   "txns24": 10752,
+   "fdv": 509597,
+   "mcap": 509597,
+   "supply": 1239.4724557,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 418.96,
+   "underlying_chg": -2.27,
+   "premium": -1.8689135000954704,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x138cb591c4a7d854d796e1906af8228d84cb7642",
+   "score": 65.2,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.7,
+     "detail": "$325.7K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 17.6,
+     "detail": "$3.87M vol / 10,752 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 7.8,
+     "detail": "-6.40% 24h / -0.21% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.2,
+     "detail": "1,239 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.87% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Advanced Micro Devices, Inc. (AMDc) scores 65/100 \u2014 watch. Price $411.13 (-6.40% 24h) on $3.87M of daily volume and $325.7K liquidity.",
+   "bulls": [
+    "Live liquidity of $325.7K on Base DEXs.",
+    "Heavy 24h volume ($3.87M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Wide onchain float (1,239 tokens minted)."
+   ],
+   "bears": [
+    "Down -6.40% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 22,
+   "symbol": "MCDc",
+   "name": "McDonald's Corporation",
+   "contract": "0xb200000000000000000000d2f4cf2f7DEBB244BB",
+   "isin": "US5801351017",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/8b9c9a9bb83fc0c94cbbb3a0233887c55a816333f21dfed4688559666bca905c.png",
+   "price": 284.36,
+   "chg24": 0.04,
+   "chg6": 0.19,
+   "chg1": 0.11,
+   "vol24": 71761.37,
+   "vol6": 12723.01,
+   "liq": 223075.52,
+   "txns24": 538,
+   "fdv": 174043,
+   "mcap": 174043,
+   "supply": 612.03776968,
+   "multiplier": 1,
+   "tenure": 21,
+   "underlying": 283.35,
+   "underlying_chg": -0.253,
+   "premium": 0.35644962061054386,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x743f16ee460ab7401321e7f35c3fd187eff7d711",
+   "score": 65.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.2,
+     "detail": "$223.1K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 12.6,
+     "detail": "$71.8K vol / 538 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.1,
+     "detail": "+0.04% 24h / +0.19% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.2,
+     "detail": "612 minted \u00b7 21d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.36% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "McDonald's Corporation (MCDc) scores 65/100 \u2014 watch. Price $284.36 (+0.04% 24h) on $71.8K of daily volume and $223.1K liquidity.",
+   "bulls": [
+    "Live liquidity of $223.1K on Base DEXs.",
+    "Positive 24h momentum (+0.04%).",
+    "Token tracks the underlying tightly (+0.36% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Low 24h volume ($71.8K) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 23,
+   "symbol": "INTCc",
+   "name": "Intel Corporation",
+   "contract": "0xB2000000000000000000004AFF16039bA04bdFBc",
+   "isin": "US4581401001",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/cc2d84b704e34b83b5fc1f3b0e89c67e5ccc9142e666a50a5cbde261cf09e2aa.png",
+   "price": 54.078,
+   "chg24": -4.79,
+   "chg6": -0.05,
+   "chg1": 0.05,
+   "vol24": 946514.78,
+   "vol6": 106870.71,
+   "liq": 219619.05,
+   "txns24": 4799,
+   "fdv": 159771,
+   "mcap": 159771,
+   "supply": 2977.43841508,
+   "multiplier": 1,
+   "tenure": 44,
+   "underlying": 55.35,
+   "underlying_chg": -0.521,
+   "premium": -2.2981029810298037,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x3d384288fa79b51de882b06b617ab7989ccad4f3",
+   "score": 63.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$219.6K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 16.0,
+     "detail": "$946.5K vol / 4,799 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.4,
+     "detail": "-4.79% 24h / -0.05% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.2,
+     "detail": "2,977 minted \u00b7 44d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.30% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Intel Corporation (INTCc) scores 64/100 \u2014 watch. Price $54.08 (-4.79% 24h) on $946.5K of daily volume and $219.6K liquidity.",
+   "bulls": [
+    "Live liquidity of $219.6K on Base DEXs.",
+    "Trading at a 2.30% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (2,977 tokens minted)."
+   ],
+   "bears": [
+    "Down -4.79% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 24,
+   "symbol": "BRK.Bc",
+   "name": "Berkshire Hathaway Inc. Class B",
+   "contract": "0xb20000000000000000000024170488e788CBbCb4",
+   "isin": "US0846707026",
+   "sector": "Financials",
+   "icon": "https://metadata.coinbase.com/equity_icons/bbc3f19dc7938d050ec626ee066c73a804097ebe8faaf9cc0151b06fc84ea467.png",
+   "price": 576.94,
+   "chg24": -0.14,
+   "chg6": -0.15,
+   "chg1": 0.07,
+   "vol24": 30957.96,
+   "vol6": 2562.48,
+   "liq": 209383.3,
+   "txns24": 722,
+   "fdv": 144910,
+   "mcap": 144910,
+   "supply": 251.16992071,
+   "multiplier": 1,
+   "tenure": 23,
+   "underlying": 577.37,
+   "underlying_chg": 0.189,
+   "premium": -0.07447563953789649,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xbc5682de77d729397739982a577b7963ef2f6556",
+   "score": 63.5,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$209.4K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 12.1,
+     "detail": "$31.0K vol / 722 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.9,
+     "detail": "-0.14% 24h / -0.15% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 5.4,
+     "detail": "251 minted \u00b7 23d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.07% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Berkshire Hathaway Inc. Class B (BRK.Bc) scores 64/100 \u2014 watch. Price $576.94 (-0.14% 24h) on $31.0K of daily volume and $209.4K liquidity.",
+   "bulls": [
+    "Live liquidity of $209.4K on Base DEXs.",
+    "Token tracks the underlying tightly (-0.07% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Down -0.14% in the last 24h \u2014 short-term momentum is negative.",
+    "Low 24h volume ($31.0K) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 25,
+   "symbol": "AVGOc",
+   "name": "Broadcom Inc.",
+   "contract": "0xB200000000000000000000Fc737aeA6196aB5a4c",
+   "isin": "US11135F1012",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/05ae387b9635774d2724b23f7fac0bd3100fe0023f4c35587b5a28db7b8768c4.png",
+   "price": 306.1,
+   "chg24": -2.42,
+   "chg6": -0.54,
+   "chg1": -0.06,
+   "vol24": 406414.11,
+   "vol6": 92094.3,
+   "liq": 218317.23,
+   "txns24": 3405,
+   "fdv": 345132,
+   "mcap": 345132,
+   "supply": 1127.4984842,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 312.04,
+   "underlying_chg": 0.587,
+   "premium": -1.903602102294577,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x086a1447d0851f0aea9d09d6c547fec8e97be413",
+   "score": 63.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$218.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 15.1,
+     "detail": "$406.4K vol / 3,405 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.0,
+     "detail": "-2.42% 24h / -0.54% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.2,
+     "detail": "1,127 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.90% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Broadcom Inc. (AVGOc) scores 63/100 \u2014 watch. Price $306.10 (-2.42% 24h) on $406.4K of daily volume and $218.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $218.3K on Base DEXs.",
+    "Wide onchain float (1,127 tokens minted).",
+    "Live on Base for 76 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -2.42% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 26,
+   "symbol": "BEc",
+   "name": "Bloom Energy Corporation",
+   "contract": "0xb20000000000000000000016f9dfe862feBA122b",
+   "isin": "US0937121079",
+   "sector": "Energy",
+   "icon": "https://metadata.coinbase.com/equity_icons/d70bb7fb735dcde077a73666df4739c3ef2c8eb23033fd6dc863f1693e5fa80b.png",
+   "price": 183.73,
+   "chg24": -8.33,
+   "chg6": 1.28,
+   "chg1": 0.44,
+   "vol24": 757316.86,
+   "vol6": 98221.73,
+   "liq": 220528.83,
+   "txns24": 5310,
+   "fdv": 227451,
+   "mcap": 227451,
+   "supply": 1237.94587694,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 188.74,
+   "underlying_chg": -3.344,
+   "premium": -2.6544452686235176,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xde2bfe5409ad9e825cdb3562a06edafb9d753dfc",
+   "score": 62.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$220.5K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 15.8,
+     "detail": "$757.3K vol / 5,310 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 7.7,
+     "detail": "-8.33% 24h / +1.28% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.2,
+     "detail": "1,238 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.65% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Bloom Energy Corporation (BEc) scores 63/100 \u2014 watch. Price $183.73 (-8.33% 24h) on $757.3K of daily volume and $220.5K liquidity.",
+   "bulls": [
+    "Live liquidity of $220.5K on Base DEXs.",
+    "Trading at a 2.65% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (1,238 tokens minted)."
+   ],
+   "bears": [
+    "Down -8.33% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 27,
+   "symbol": "MRNAc",
+   "name": "Moderna, Inc.",
+   "contract": "0xB200000000000000000000e215e9B76ecBA02468",
+   "isin": "US60770K1079",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/98d174e79a7238a1866a1f7e5d0a3a49f95e566affef238e5c5e3ab970924d7a.png",
+   "price": 253.33,
+   "chg24": -3.67,
+   "chg6": 0.38,
+   "chg1": 0.11,
+   "vol24": 346749.34,
+   "vol6": 41428.64,
+   "liq": 224323.41,
+   "txns24": 1905,
+   "fdv": 132136,
+   "mcap": 132136,
+   "supply": 521.57666143,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 256.68,
+   "underlying_chg": -0.662,
+   "premium": -1.3051270063892728,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x4ae3780242f43ef63c471fb8c2e9d30ec5fd5821",
+   "score": 62.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.2,
+     "detail": "$224.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 14.6,
+     "detail": "$346.7K vol / 1,905 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.9,
+     "detail": "-3.67% 24h / +0.38% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.4,
+     "detail": "522 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.31% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Moderna, Inc. (MRNAc) scores 62/100 \u2014 watch. Price $253.33 (-3.67% 24h) on $346.7K of daily volume and $224.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $224.3K on Base DEXs.",
+    "Live on Base for 72 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -3.67% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 28,
+   "symbol": "MRVLc",
+   "name": "Marvell Technology, Inc.",
+   "contract": "0xB200000000000000000000eC3c4c7395Cc609813",
+   "isin": "US5738741041",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/d58939c6dddb2b72c5835c3919644ce758038a1964a39777863b73be90a63891.png",
+   "price": 143.18,
+   "chg24": -4.64,
+   "chg6": -0.43,
+   "chg1": 0.25,
+   "vol24": 256664.34,
+   "vol6": 55401.44,
+   "liq": 220464.06,
+   "txns24": 3594,
+   "fdv": 136726,
+   "mcap": 136726,
+   "supply": 954.91507183,
+   "multiplier": 1.0000018650482796,
+   "tenure": 72,
+   "underlying": 146.79,
+   "underlying_chg": 0.055,
+   "premium": -2.4592955923427917,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x611ab290422d534d9595b01e648911fefa963137",
+   "score": 62.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$220.5K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 14.7,
+     "detail": "$256.7K vol / 3,594 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.3,
+     "detail": "-4.64% 24h / -0.43% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.9,
+     "detail": "955 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.46% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Marvell Technology, Inc. (MRVLc) scores 62/100 \u2014 watch. Price $143.18 (-4.64% 24h) on $256.7K of daily volume and $220.5K liquidity.",
+   "bulls": [
+    "Live liquidity of $220.5K on Base DEXs.",
+    "Trading at a 2.46% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 72 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -4.64% in the last 24h \u2014 short-term momentum is negative."
+   ]
+  },
+  {
+   "rank": 29,
+   "symbol": "KOc",
+   "name": "The Coca-Cola Company",
+   "contract": "0xb200000000000000000000ffef181DB6dC5ed6A3",
+   "isin": "US1912161007",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/f8035ffe3d3d68753996fb38c99b69649604250dfafc8e51f0b206c34ae71826.png",
+   "price": 97.34,
+   "chg24": 1.22,
+   "chg6": 0.21,
+   "chg1": -0.01,
+   "vol24": 1275.46,
+   "vol6": 52.81,
+   "liq": 215823.14,
+   "txns24": 38,
+   "fdv": 146207,
+   "mcap": 146207,
+   "supply": 1502,
+   "multiplier": 1,
+   "tenure": 21,
+   "underlying": 97.05,
+   "underlying_chg": 0.737,
+   "premium": 0.29881504379185575,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x59c7a81e752fca11b89e29fa98e56a6f2ead5fb3",
+   "score": 61.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$215.8K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 7.9,
+     "detail": "$1.3K vol / 38 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.5,
+     "detail": "+1.22% 24h / +0.21% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.9,
+     "detail": "1,502 minted \u00b7 21d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.30% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "The Coca-Cola Company (KOc) scores 61/100 \u2014 watch. Price $97.34 (+1.22% 24h) on $1.3K of daily volume and $215.8K liquidity.",
+   "bulls": [
+    "Live liquidity of $215.8K on Base DEXs.",
+    "Positive 24h momentum (+1.22%).",
+    "Token tracks the underlying tightly (+0.30% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Low 24h volume ($1.3K) \u2014 few counterparties right now.",
+    "Only 38 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 30,
+   "symbol": "SNDKc",
+   "name": "Sandisk Corporation",
+   "contract": "0xb200000000000000000000397293Cb8cda9a10c5",
+   "isin": "US80004C2008",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/495de6bc9902690826d533b9506494890f59d611d10f04231c00936f659bb0cb.png",
+   "price": 685.086,
+   "chg24": -7.23,
+   "chg6": -1.34,
+   "chg1": 0.17,
+   "vol24": 16847092.93,
+   "vol6": 3710192.41,
+   "liq": 1016439.68,
+   "txns24": 26192,
+   "fdv": 1952866,
+   "mcap": 1952866,
+   "supply": 2850.53853669,
+   "multiplier": 8,
+   "tenure": 97,
+   "underlying": 89.6,
+   "underlying_chg": -1.354,
+   "premium": 664.6049107142858,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x2836e062a3fe75943a7f4a552e2365b98e414e75",
+   "score": 61.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 18.1,
+     "detail": "$1.02M on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 19.3,
+     "detail": "$16.85M vol / 26,192 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 7.1,
+     "detail": "-7.23% 24h / -1.34% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.6,
+     "detail": "2,851 minted \u00b7 97d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 7,
+     "detail": "+664.60% vs underlying"
+    }
+   ],
+   "verdict": "Watch",
+   "vclass": "watch",
+   "thesis": "Sandisk Corporation (SNDKc) scores 61/100 \u2014 watch. Price $685.09 (-7.23% 24h) on $16.85M of daily volume and $1.02M liquidity.",
+   "bulls": [
+    "Deep onchain liquidity ($1.02M) \u2014 sizeable orders can fill with limited slippage.",
+    "Heavy 24h volume ($16.85M) \u2014 the most actively traded tokenized stock in its cohort.",
+    "Multiplier 8.0000 \u2014 distributions have been reinvested into the token ratio."
+   ],
+   "bears": [
+    "Down -7.23% in the last 24h \u2014 short-term momentum is negative.",
+    "Trading at a 664.60% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 31,
+   "symbol": "WDCc",
+   "name": "Western Digital Corporation",
+   "contract": "0xb2000000000000000000008fde21a1F5c69FeC0b",
+   "isin": "US9581021055",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/562d8cfa05f74f00cabe4df95201cba6a30a87f4d29e897716b6b963bd23d9a5.png",
+   "price": 290.35,
+   "chg24": -4,
+   "chg6": -0.06,
+   "chg1": null,
+   "vol24": 1304.78,
+   "vol6": 232.62,
+   "liq": 210077.44,
+   "txns24": 142,
+   "fdv": 146650,
+   "mcap": 146650,
+   "supply": 505.07737684,
+   "multiplier": 1,
+   "tenure": 44,
+   "underlying": 298.52,
+   "underlying_chg": -0.104,
+   "premium": -2.7368350529277663,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x8468bfd8a3c5bb04c44dabf3329d7902f340b12b",
+   "score": 55.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 16.1,
+     "detail": "$210.1K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 8.6,
+     "detail": "$1.3K vol / 142 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.6,
+     "detail": "-4.00% 24h / -0.06% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.6,
+     "detail": "505 minted \u00b7 44d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.74% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "Western Digital Corporation (WDCc) scores 55/100 \u2014 early. Price $290.35 (-4.00% 24h) on $1.3K of daily volume and $210.1K liquidity.",
+   "bulls": [
+    "Live liquidity of $210.1K on Base DEXs.",
+    "Trading at a 2.74% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 44 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -4.00% in the last 24h \u2014 short-term momentum is negative.",
+    "Low 24h volume ($1.3K) \u2014 few counterparties right now.",
+    "Only 142 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 32,
+   "symbol": "NOWc",
+   "name": "ServiceNow, Inc.",
+   "contract": "0xB20000000000000000000082Cd2C7801305808Df",
+   "isin": "US81762P1021",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/441e542d8b289310e00576923841871bf3df702907b6a5be7ffa19b58e63caf7.png",
+   "price": 85.022,
+   "chg24": 1.18,
+   "chg6": -0.18,
+   "chg1": null,
+   "vol24": 2362.82,
+   "vol6": 59.19,
+   "liq": 4307.03,
+   "txns24": 106,
+   "fdv": 121425,
+   "mcap": 121425,
+   "supply": 1428.14910025,
+   "multiplier": 1,
+   "tenure": 16,
+   "underlying": 86.17,
+   "underlying_chg": 3.21,
+   "premium": -1.3322502030869154,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xe2935cd42271a31afdedaeebc1e491214202e6b0",
+   "score": 52.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 11.0,
+     "detail": "$4.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 8.9,
+     "detail": "$2.4K vol / 106 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.3,
+     "detail": "+1.18% 24h / -0.18% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.7,
+     "detail": "1,428 minted \u00b7 16d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.33% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "ServiceNow, Inc. (NOWc) scores 52/100 \u2014 early. Price $85.02 (+1.18% 24h) on $2.4K of daily volume and $4.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $4.3K on Base DEXs.",
+    "Positive 24h momentum (+1.18%).",
+    "Wide onchain float (1,428 tokens minted)."
+   ],
+   "bears": [
+    "Thin liquidity ($4.3K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($2.4K) \u2014 few counterparties right now.",
+    "Only 106 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 33,
+   "symbol": "SONYc",
+   "name": "Sony Group Corporation",
+   "contract": "0xb200000000000000000000a26326a922FFA87f6C",
+   "isin": "US8356993076",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/3dd0c7e60556b727ecc20c577d42a858fe6f1b05cf271134d2e831238fb99db8.png",
+   "price": 26.28,
+   "chg24": -1.66,
+   "chg6": -1.26,
+   "chg1": -1.26,
+   "vol24": 347.72,
+   "vol6": 225.51,
+   "liq": 10553.21,
+   "txns24": 120,
+   "fdv": 52838,
+   "mcap": 52838,
+   "supply": 2010,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 25.9,
+   "underlying_chg": -1.894,
+   "premium": 1.4671814671814776,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x85f6bc7f6a5f88bf3af928d14680554cb71b3ffc3c963ad903ff6f04a3547a28",
+   "score": 51.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 12.2,
+     "detail": "$10.6K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 7.4,
+     "detail": "$347.72 vol / 120 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.0,
+     "detail": "-1.66% 24h / -1.26% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.3,
+     "detail": "2,010 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "+1.47% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "Sony Group Corporation (SONYc) scores 52/100 \u2014 early. Price $26.28 (-1.66% 24h) on $347.72 of daily volume and $10.6K liquidity.",
+   "bulls": [
+    "Live liquidity of $10.6K on Base DEXs.",
+    "Wide onchain float (2,010 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -1.66% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($10.6K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($347.72) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 34,
+   "symbol": "GMEc",
+   "name": "GameStop Corp.",
+   "contract": "0xb2000000000000000000007790ed6E48e06eD935",
+   "isin": "US36467W1099",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/3c421afc3407038dbc631169eb67566659e55a70a932156d64c2f863a1119a58.png",
+   "price": 25.16,
+   "chg24": -6.81,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 744.82,
+   "vol6": null,
+   "liq": 504.33,
+   "txns24": 3,
+   "fdv": 163302,
+   "mcap": 163302,
+   "supply": 6490.00732968,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 25.41,
+   "underlying_chg": -1.128,
+   "premium": -0.9838646202282586,
+   "dex": "aerodrome",
+   "pair_url": "https://dexscreener.com/base/0xbbe3491582dd226bb35c6bc14afb825941390f45",
+   "score": 51.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 8.2,
+     "detail": "$504.33 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 6.2,
+     "detail": "$744.82 vol / 3 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 7.7,
+     "detail": "-6.81% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.7,
+     "detail": "6,490 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.98% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "GameStop Corp. (GMEc) scores 52/100 \u2014 early. Price $25.16 (-6.81% 24h) on $744.82 of daily volume and $504.33 liquidity.",
+   "bulls": [
+    "Live liquidity of $504.33 on Base DEXs.",
+    "Token tracks the underlying tightly (-0.98% vs the share) \u2014 no meaningful premium.",
+    "Wide onchain float (6,490 tokens minted)."
+   ],
+   "bears": [
+    "Down -6.81% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($504.33) \u2014 larger orders will move the price.",
+    "Low 24h volume ($744.82) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 35,
+   "symbol": "SNOWc",
+   "name": "Snowflake Inc.",
+   "contract": "0xB2000000000000000000004AcDC9A922FCfBCc7f",
+   "isin": "US8334451098",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/1914120c61e2fdeb8f1202559f0ea0fbdd16011d60ff9183c9bbad19a72e0ab4.png",
+   "price": 295.46,
+   "chg24": 3.32,
+   "chg6": 0.39,
+   "chg1": 0.25,
+   "vol24": 69.22,
+   "vol6": 4.1,
+   "liq": 312.19,
+   "txns24": 204,
+   "fdv": 147730,
+   "mcap": 147730,
+   "supply": 500,
+   "multiplier": 1,
+   "tenure": 16,
+   "underlying": 298.28,
+   "underlying_chg": 5.575,
+   "premium": -0.945420410352682,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x20812d6c78d972eea8df85319ec721db1e67b31f",
+   "score": 51.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.5,
+     "detail": "$312.19 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 6.4,
+     "detail": "$69.22 vol / 204 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 11.2,
+     "detail": "+3.32% 24h / +0.39% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 5.8,
+     "detail": "500 minted \u00b7 16d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.95% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "Snowflake Inc. (SNOWc) scores 51/100 \u2014 early. Price $295.46 (+3.32% 24h) on $69.22 of daily volume and $312.19 liquidity.",
+   "bulls": [
+    "Live liquidity of $312.19 on Base DEXs.",
+    "Positive 24h momentum (+3.32%).",
+    "Token tracks the underlying tightly (-0.95% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Thin liquidity ($312.19) \u2014 larger orders will move the price.",
+    "Low 24h volume ($69.22) \u2014 few counterparties right now.",
+    "Only 204 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 36,
+   "symbol": "ADBEc",
+   "name": "Adobe Inc.",
+   "contract": "0xB20000000000000000000034533Ed3961f222Cd4",
+   "isin": "US00724F1012",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/c0935c5a81483dfd55f9b6892d0167554d5add886431cbc61e7eb0b8ff8ad49e.png",
+   "price": 219.082,
+   "chg24": 1.64,
+   "chg6": -0.18,
+   "chg1": -0.18,
+   "vol24": 87.02,
+   "vol6": 1.4,
+   "liq": 296.68,
+   "txns24": 75,
+   "fdv": 131449,
+   "mcap": 131449,
+   "supply": 600,
+   "multiplier": 1,
+   "tenure": 16,
+   "underlying": 220.58,
+   "underlying_chg": 2.638,
+   "premium": -0.6791186870976573,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x80997e422e1d03f8d41fe831a306df674128050d",
+   "score": 50.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.5,
+     "detail": "$296.68 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 6.1,
+     "detail": "$87.02 vol / 75 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.5,
+     "detail": "+1.64% 24h / -0.18% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.0,
+     "detail": "600 minted \u00b7 16d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "-0.68% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "Adobe Inc. (ADBEc) scores 50/100 \u2014 early. Price $219.08 (+1.64% 24h) on $87.02 of daily volume and $296.68 liquidity.",
+   "bulls": [
+    "Live liquidity of $296.68 on Base DEXs.",
+    "Positive 24h momentum (+1.64%).",
+    "Token tracks the underlying tightly (-0.68% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Thin liquidity ($296.68) \u2014 larger orders will move the price.",
+    "Low 24h volume ($87.02) \u2014 few counterparties right now.",
+    "Only 75 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 37,
+   "symbol": "LITEc",
+   "name": "Lumentum Holdings Inc",
+   "contract": "0xB200000000000000000000eDA6C2c6F11E0F838f",
+   "isin": "US55024U1097",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/1a25cfcc04f5b25c746cfb8a2898efd5da0cfde2229b6753ad921905a678f662.png",
+   "price": 541.39,
+   "chg24": -4.77,
+   "chg6": -0.51,
+   "chg1": 0.13,
+   "vol24": 1823.6,
+   "vol6": 1101.8,
+   "liq": 4981.22,
+   "txns24": 70,
+   "fdv": 115132,
+   "mcap": 115132,
+   "supply": 212.65962597,
+   "multiplier": 1,
+   "tenure": 44,
+   "underlying": 557.22,
+   "underlying_chg": 0.893,
+   "premium": -2.840888697462407,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x16b8228cd097865d8f5a534b95e42e17d84551b0",
+   "score": 48.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 11.2,
+     "detail": "$5.0K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 8.5,
+     "detail": "$1.8K vol / 70 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.2,
+     "detail": "-4.77% 24h / -0.51% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 5.9,
+     "detail": "213 minted \u00b7 44d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.84% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "Lumentum Holdings Inc (LITEc) scores 49/100 \u2014 early. Price $541.39 (-4.77% 24h) on $1.8K of daily volume and $5.0K liquidity.",
+   "bulls": [
+    "Live liquidity of $5.0K on Base DEXs.",
+    "Trading at a 2.84% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 44 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -4.77% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($5.0K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($1.8K) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 38,
+   "symbol": "PYPLc",
+   "name": "PayPal Holdings, Inc.",
+   "contract": "0xb200000000000000000000450ad3abE5d4846c6E",
+   "isin": "US70450Y1038",
+   "sector": "Financials",
+   "icon": "https://metadata.coinbase.com/equity_icons/b0023876e88d8c35430d618a5008e423023187143d62f22977c95a29ae59f276.png",
+   "price": 57.19,
+   "chg24": -1.88,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10.93,
+   "vol6": null,
+   "liq": 177,
+   "txns24": 4,
+   "fdv": 35179,
+   "mcap": 35179,
+   "supply": 615.06274496,
+   "multiplier": 1,
+   "tenure": 71,
+   "underlying": 57.11,
+   "underlying_chg": -1.262,
+   "premium": 0.14008054631413636,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x0fbf759614b9b6bbc5b17896f57689f6111d70a6",
+   "score": 46.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 6.8,
+     "detail": "$177.00 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.9,
+     "detail": "$10.93 vol / 4 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.4,
+     "detail": "-1.88% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.5,
+     "detail": "615 minted \u00b7 71d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.14% vs underlying"
+    }
+   ],
+   "verdict": "Early",
+   "vclass": "early",
+   "thesis": "PayPal Holdings, Inc. (PYPLc) scores 47/100 \u2014 early. Price $57.19 (-1.88% 24h) on $10.93 of daily volume and $177.00 liquidity.",
+   "bulls": [
+    "Live liquidity of $177.00 on Base DEXs.",
+    "Token tracks the underlying tightly (+0.14% vs the share) \u2014 no meaningful premium.",
+    "Live on Base for 71 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -1.88% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($177.00) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.93) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 39,
+   "symbol": "RKLBc",
+   "name": "Rocket Lab Corporation",
+   "contract": "0xb200000000000000000000e8E50CBbb9a3861a3C",
+   "isin": "US7731211089",
+   "sector": "Industrials",
+   "icon": "https://metadata.coinbase.com/equity_icons/5dd62fb150e6fc6ba2d15c89a567571bcf420911c54efdf53cf8158f39ededf1.png",
+   "price": 57.14,
+   "chg24": 4.54,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 6.27,
+   "vol6": null,
+   "liq": 20.72,
+   "txns24": 4,
+   "fdv": 31493,
+   "mcap": 31493,
+   "supply": 551.1199841,
+   "multiplier": 1,
+   "tenure": 47,
+   "underlying": 57.14,
+   "underlying_chg": 4.863,
+   "premium": 0.0,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xbd22fe454e744ded505eab1beb291a7457b383ba",
+   "score": 44.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.0,
+     "detail": "$20.72 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.5,
+     "detail": "$6.27 vol / 4 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 11.5,
+     "detail": "+4.54% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.8,
+     "detail": "551 minted \u00b7 47d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 20,
+     "detail": "+0.00% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Rocket Lab Corporation (RKLBc) scores 45/100 \u2014 thin. Price $57.14 (+4.54% 24h) on $6.27 of daily volume and $20.72 liquidity.",
+   "bulls": [
+    "Live liquidity of $20.72 on Base DEXs.",
+    "Positive 24h momentum (+4.54%).",
+    "Token tracks the underlying tightly (+0.00% vs the share) \u2014 no meaningful premium."
+   ],
+   "bears": [
+    "Thin liquidity ($20.72) \u2014 larger orders will move the price.",
+    "Low 24h volume ($6.27) \u2014 few counterparties right now.",
+    "Only 4 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 40,
+   "symbol": "RDDTc",
+   "name": "Reddit, Inc.",
+   "contract": "0xb20000000000000000000066242d4067724cB7A1",
+   "isin": "US75734B1008",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/b10e490495d7918a3b6ae1281f416cb608a4642ba05ec442ed14546b40c8936d.png",
+   "price": 94.65,
+   "chg24": 0.45,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 3.23,
+   "vol6": null,
+   "liq": 1536.06,
+   "txns24": 4,
+   "fdv": 61698,
+   "mcap": 61698,
+   "supply": 651.79872126,
+   "multiplier": 1,
+   "tenure": 76,
+   "underlying": 96.7,
+   "underlying_chg": 0.135,
+   "premium": -2.119958634953456,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x66d6065b2ff03cf3e7424f9c3150aff8275b189d",
+   "score": 44.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 9.6,
+     "detail": "$1.5K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.1,
+     "detail": "$3.23 vol / 4 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.1,
+     "detail": "+0.45% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.7,
+     "detail": "652 minted \u00b7 76d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.12% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Reddit, Inc. (RDDTc) scores 45/100 \u2014 thin. Price $94.65 (+0.45% 24h) on $3.23 of daily volume and $1.5K liquidity.",
+   "bulls": [
+    "Live liquidity of $1.5K on Base DEXs.",
+    "Positive 24h momentum (+0.45%).",
+    "Trading at a 2.12% discount to the underlying share \u2014 a value entry on paper."
+   ],
+   "bears": [
+    "Thin liquidity ($1.5K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($3.23) \u2014 few counterparties right now.",
+    "Only 4 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 41,
+   "symbol": "SEc",
+   "name": "Sea Limited",
+   "contract": "0xB2000000000000000000003088798F6d0722AaAC",
+   "isin": "US81141R1005",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/2d1bb197ce0e821bd2f1b4cd7055c9db780c59a6231b9ac6ca938585ee55e82f.png",
+   "price": 71.53,
+   "chg24": -3.24,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 73.54,
+   "vol6": null,
+   "liq": 831.11,
+   "txns24": 4,
+   "fdv": 31976,
+   "mcap": 31976,
+   "supply": 447,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 73.4,
+   "underlying_chg": 3.878,
+   "premium": -2.5476839237057236,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x27d352c10f906d6e3b89c652fe56214c64e02353",
+   "score": 44.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 8.8,
+     "detail": "$831.11 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 4.4,
+     "detail": "$73.54 vol / 4 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.9,
+     "detail": "-3.24% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.0,
+     "detail": "447 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.55% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Sea Limited (SEc) scores 44/100 \u2014 thin. Price $71.53 (-3.24% 24h) on $73.54 of daily volume and $831.11 liquidity.",
+   "bulls": [
+    "Live liquidity of $831.11 on Base DEXs.",
+    "Trading at a 2.55% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -3.24% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($831.11) \u2014 larger orders will move the price.",
+    "Low 24h volume ($73.54) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 42,
+   "symbol": "UBERc",
+   "name": "Uber Technologies, Inc.",
+   "contract": "0xb200000000000000000000cAE20cb1446462e24c",
+   "isin": "US90353T1007",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/0a1b82e9a6af837440fda434872012887f14317248bd1ba6a337ee2c8bb27d08.png",
+   "price": 61.33,
+   "chg24": -3.73,
+   "chg6": -1.52,
+   "chg1": 0.04,
+   "vol24": 83.02,
+   "vol6": 2.35,
+   "liq": 298.14,
+   "txns24": 82,
+   "fdv": 131375,
+   "mcap": 131375,
+   "supply": 2142.10288127,
+   "multiplier": 1,
+   "tenure": 16,
+   "underlying": 62.38,
+   "underlying_chg": -2.318,
+   "premium": -1.6832318050657324,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x10658504d00d3d65610c0fd72a81b6926109117a",
+   "score": 43.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.5,
+     "detail": "$298.14 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 6.1,
+     "detail": "$83.02 vol / 82 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.2,
+     "detail": "-3.73% 24h / -1.52% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.1,
+     "detail": "2,142 minted \u00b7 16d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-1.68% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Uber Technologies, Inc. (UBERc) scores 44/100 \u2014 thin. Price $61.33 (-3.73% 24h) on $83.02 of daily volume and $298.14 liquidity.",
+   "bulls": [
+    "Live liquidity of $298.14 on Base DEXs.",
+    "Wide onchain float (2,142 tokens minted)."
+   ],
+   "bears": [
+    "Down -3.73% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($298.14) \u2014 larger orders will move the price.",
+    "Low 24h volume ($83.02) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 43,
+   "symbol": "BILIc",
+   "name": "Bilibili Inc.",
+   "contract": "0xb200000000000000000000ca7C6D1438e7245eb6",
+   "isin": "US0900401060",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/1420eff041ba9157e413f9064446f481b6242fbe4c7ade48231bc465523affa4.png",
+   "price": 12.0044,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 13.96,
+   "vol6": null,
+   "liq": 287.33,
+   "txns24": 1,
+   "fdv": 28210,
+   "mcap": 28210,
+   "supply": 2350,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 12.36,
+   "underlying_chg": 3.778,
+   "premium": -2.8770226537216725,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x0d2c73b6cf3e0684b2fb9dc2f52f53a03ad26104a28c7ee564b975a57a21ba64",
+   "score": 43.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.4,
+     "detail": "$287.33 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.6,
+     "detail": "$13.96 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.4,
+     "detail": "2,350 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.88% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Bilibili Inc. (BILIc) scores 43/100 \u2014 thin. Price $12.00 on $13.96 of daily volume.",
+   "bulls": [
+    "Live liquidity of $287.33 on Base DEXs.",
+    "Trading at a 2.88% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (2,350 tokens minted)."
+   ],
+   "bears": [
+    "Thin liquidity ($287.33) \u2014 larger orders will move the price.",
+    "Low 24h volume ($13.96) \u2014 few counterparties right now.",
+    "Only 1 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 44,
+   "symbol": "NIOc",
+   "name": "NIO Inc.",
+   "contract": "0xb2000000000000000000002D2B5dc53c61f1bA06",
+   "isin": "US62914V1061",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/ac665f1d791de17c3ec442c3b84586056348497737b452544300975adf84e5e4.png",
+   "price": 3.21,
+   "chg24": -5.03,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 1478.14,
+   "vol6": null,
+   "liq": 13841.58,
+   "txns24": 9,
+   "fdv": 49178,
+   "mcap": 49178,
+   "supply": 15319,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 2.32,
+   "underlying_chg": -2.11,
+   "premium": 38.36206896551726,
+   "dex": "aerodrome",
+   "pair_url": "https://dexscreener.com/base/0x484cc2ca594ced3fe38362fe950c60ce66f53f6d",
+   "score": 43.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 12.5,
+     "detail": "$13.8K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 7.2,
+     "detail": "$1.5K vol / 9 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.3,
+     "detail": "-5.03% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 10.0,
+     "detail": "15,319 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+38.36% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "NIO Inc. (NIOc) scores 43/100 \u2014 thin. Price $3.21 (-5.03% 24h) on $1.5K of daily volume and $13.8K liquidity.",
+   "bulls": [
+    "Live liquidity of $13.8K on Base DEXs.",
+    "Wide onchain float (15,319 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -5.03% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($13.8K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($1.5K) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 45,
+   "symbol": "INFYc",
+   "name": "Infosys Limited",
+   "contract": "0xb200000000000000000000F6b0417af5F52341FC",
+   "isin": "US4567881085",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/383a0bb75c8509297716661fb9d72ec25fb52509249cf91a3eaecc83c5dce286.png",
+   "price": 13.69,
+   "chg24": -4.93,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10.94,
+   "vol6": null,
+   "liq": 38.58,
+   "txns24": 3,
+   "fdv": 38672,
+   "mcap": 38672,
+   "supply": 2824,
+   "multiplier": 1.0216429909252833,
+   "tenure": 61,
+   "underlying": 13.54,
+   "underlying_chg": 2.731,
+   "premium": 1.107828655834564,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x60d2616466d555e86d561054c5625a3a2965c4eb",
+   "score": 41.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.8,
+     "detail": "$38.58 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.8,
+     "detail": "$10.94 vol / 3 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 8.4,
+     "detail": "-4.93% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.6,
+     "detail": "2,824 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 17,
+     "detail": "+1.11% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Infosys Limited (INFYc) scores 42/100 \u2014 thin. Price $13.69 (-4.93% 24h) on $10.94 of daily volume and $38.58 liquidity.",
+   "bulls": [
+    "Live liquidity of $38.58 on Base DEXs.",
+    "Multiplier 1.0216 \u2014 distributions have been reinvested into the token ratio.",
+    "Wide onchain float (2,824 tokens minted)."
+   ],
+   "bears": [
+    "Down -4.93% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($38.58) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.94) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 46,
+   "symbol": "CRWVc",
+   "name": "CoreWeave, Inc.",
+   "contract": "0xB200000000000000000000F111184A74720787E6",
+   "isin": "US21873S1087",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/43c7fe215cc44bb5e9fd69cd7c3df620081f95199ce0546ed9106ee5f6576fd7.png",
+   "price": 43.79,
+   "chg24": -11.2,
+   "chg6": -11.2,
+   "chg1": 0.79,
+   "vol24": 110.08,
+   "vol6": 60.08,
+   "liq": 136.93,
+   "txns24": 32,
+   "fdv": 109960,
+   "mcap": 109960,
+   "supply": 2510.86206506,
+   "multiplier": 1,
+   "tenure": 47,
+   "underlying": 44.87,
+   "underlying_chg": -0.796,
+   "premium": -2.4069534209939736,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x4d942b4239e0894e5a80ca2b3944e3467f4ee464",
+   "score": 37.9,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 6.5,
+     "detail": "$136.93 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 5.8,
+     "detail": "$110.08 vol / 32 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 2.5,
+     "detail": "-11.20% 24h / -11.20% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.1,
+     "detail": "2,511 minted \u00b7 47d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.41% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "CoreWeave, Inc. (CRWVc) scores 38/100 \u2014 thin. Price $43.79 (-11.20% 24h) on $110.08 of daily volume and $136.93 liquidity.",
+   "bulls": [
+    "Live liquidity of $136.93 on Base DEXs.",
+    "Trading at a 2.41% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (2,511 tokens minted)."
+   ],
+   "bears": [
+    "Down -11.20% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($136.93) \u2014 larger orders will move the price.",
+    "Low 24h volume ($110.08) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 47,
+   "symbol": "AAOIc",
+   "name": "Applied Optoelectronics Inc",
+   "contract": "0xb200000000000000000000cf36D05963A3E2205c",
+   "isin": "US03823U1025",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/9cc3d4c0fa410495dd450bc06e63190a21a38b7da0fc41a8ec7ae0bad8ef7585.png",
+   "price": 34.24,
+   "chg24": -14.76,
+   "chg6": -14.76,
+   "chg1": -0.8,
+   "vol24": 40.72,
+   "vol6": 30.59,
+   "liq": 1282.82,
+   "txns24": 22,
+   "fdv": 119918,
+   "mcap": 119918,
+   "supply": 3501.87870982,
+   "multiplier": 1,
+   "tenure": 44,
+   "underlying": 35.225,
+   "underlying_chg": -0.635,
+   "premium": -2.796309439318667,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xfb35d41801893197b5a4d477d0bf6737d2ad6106",
+   "score": 37.6,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 9.4,
+     "detail": "$1.3K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 4.8,
+     "detail": "$40.72 vol / 22 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 0.2,
+     "detail": "-14.76% 24h / -14.76% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.3,
+     "detail": "3,502 minted \u00b7 44d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 15,
+     "detail": "-2.80% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Applied Optoelectronics Inc (AAOIc) scores 38/100 \u2014 thin. Price $34.24 (-14.76% 24h) on $40.72 of daily volume and $1.3K liquidity.",
+   "bulls": [
+    "Live liquidity of $1.3K on Base DEXs.",
+    "Trading at a 2.80% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (3,502 tokens minted)."
+   ],
+   "bears": [
+    "Down -14.76% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($1.3K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($40.72) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 48,
+   "symbol": "NOKc",
+   "name": "Nokia Corporation",
+   "contract": "0xB2000000000000000000005ac674f707E357409c",
+   "isin": "US6549022043",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/a439a52a14be6becd7b40d129b295d675b9cde07a4014813e367ebd223ce4c1a.png",
+   "price": 8.12,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 4.38,
+   "vol6": null,
+   "liq": 133.27,
+   "txns24": 1,
+   "fdv": 45874,
+   "mcap": 45874,
+   "supply": 5644.30348936,
+   "multiplier": 1.0019604756256093,
+   "tenure": 61,
+   "underlying": 7.84,
+   "underlying_chg": 1.161,
+   "premium": 3.5714285714285587,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x6b6114f5e3d12e068574bbfc623316848a75dac143ce615c7c5eaef63d2a24f4",
+   "score": 37.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 6.4,
+     "detail": "$133.27 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 1.8,
+     "detail": "$4.38 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.2,
+     "detail": "5,644 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 10,
+     "detail": "+3.57% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Nokia Corporation (NOKc) scores 37/100 \u2014 thin. Price $8.12 on $4.38 of daily volume.",
+   "bulls": [
+    "Live liquidity of $133.27 on Base DEXs.",
+    "Wide onchain float (5,644 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($133.27) \u2014 larger orders will move the price.",
+    "Low 24h volume ($4.38) \u2014 few counterparties right now.",
+    "Trading at a 3.57% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 49,
+   "symbol": "NVOc",
+   "name": "Novo Nordisk A/S",
+   "contract": "0xb2000000000000000000008D5328e9208773dC58",
+   "isin": "US6701002056",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/40e22cff092db9b0a95196d7105afde4145299332eb5794b58562382c0ac00dc.png",
+   "price": 37.93,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 4.94,
+   "vol6": null,
+   "liq": 9988.91,
+   "txns24": 1,
+   "fdv": 31027,
+   "mcap": 31027,
+   "supply": 818,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 40.74,
+   "underlying_chg": -0.416,
+   "premium": -6.897398134511546,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x12007af854f35439a188c0a0c77729c9070127ba2def278b17e11a66d2b25928",
+   "score": 36.4,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 12.1,
+     "detail": "$10.0K on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 1.8,
+     "detail": "$4.94 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.5,
+     "detail": "818 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-6.90% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Novo Nordisk A/S (NVOc) scores 36/100 \u2014 thin. Price $37.93 on $4.94 of daily volume.",
+   "bulls": [
+    "Live liquidity of $10.0K on Base DEXs.",
+    "Trading at a 6.90% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($10.0K) \u2014 larger orders will move the price.",
+    "Low 24h volume ($4.94) \u2014 few counterparties right now.",
+    "Only 1 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 50,
+   "symbol": "WRDc",
+   "name": "WeRide Inc.",
+   "contract": "0xb200000000000000000000e88EFe88D8aDE3f0dA",
+   "isin": "US9509151083",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/9db143a13b85570c4ea5eca8ed4106218e050dc6ab61ec6d8ac3cefa0f774032.png",
+   "price": 3.94,
+   "chg24": 0.9,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 30.71,
+   "vol6": null,
+   "liq": 145.65,
+   "txns24": 2,
+   "fdv": 29616,
+   "mcap": 29616,
+   "supply": 7504,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 3.19,
+   "underlying_chg": 0.0,
+   "premium": 23.510971786833856,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xd26b3ddd97b3a2726f895ed11a0450f865bc9aa6",
+   "score": 34.7,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 6.5,
+     "detail": "$145.65 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 3.4,
+     "detail": "$30.71 vol / 2 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.3,
+     "detail": "+0.90% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.4,
+     "detail": "7,504 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+23.51% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "WeRide Inc. (WRDc) scores 35/100 \u2014 thin. Price $3.94 (+0.90% 24h) on $30.71 of daily volume and $145.65 liquidity.",
+   "bulls": [
+    "Live liquidity of $145.65 on Base DEXs.",
+    "Positive 24h momentum (+0.90%).",
+    "Wide onchain float (7,504 tokens minted)."
+   ],
+   "bears": [
+    "Thin liquidity ($145.65) \u2014 larger orders will move the price.",
+    "Low 24h volume ($30.71) \u2014 few counterparties right now.",
+    "Trading at a 23.51% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 51,
+   "symbol": "QUBTc",
+   "name": "Quantum Computing Inc.",
+   "contract": "0xb200000000000000000000CA425ab42e07C35bC3",
+   "isin": "US74766W1080",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/654c1b2fa043d39f365bc2bcd07b7b988f08f651918087874ffd8e5b0db75d80.png",
+   "price": 5.031,
+   "chg24": 0.26,
+   "chg6": -0.11,
+   "chg1": null,
+   "vol24": 38.39,
+   "vol6": 0.83,
+   "liq": 240.65,
+   "txns24": 6,
+   "fdv": 1445,
+   "mcap": 1445,
+   "supply": 287.21009592,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 5.49,
+   "underlying_chg": 0.091,
+   "premium": -8.360655737704924,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xfec155cd70c04bc64623c12a6daaa05cd01b840d",
+   "score": 33.2,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.2,
+     "detail": "$240.65 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 4.1,
+     "detail": "$38.39 vol / 6 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "+0.26% 24h / -0.11% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.9,
+     "detail": "287 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-8.36% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Quantum Computing Inc. (QUBTc) scores 33/100 \u2014 thin. Price $5.03 (+0.26% 24h) on $38.39 of daily volume and $240.65 liquidity.",
+   "bulls": [
+    "Live liquidity of $240.65 on Base DEXs.",
+    "Positive 24h momentum (+0.26%).",
+    "Trading at a 8.36% discount to the underlying share \u2014 a value entry on paper."
+   ],
+   "bears": [
+    "Thin liquidity ($240.65) \u2014 larger orders will move the price.",
+    "Low 24h volume ($38.39) \u2014 few counterparties right now.",
+    "Only 6 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 52,
+   "symbol": "PDDc",
+   "name": "PDD Holdings Inc.",
+   "contract": "0xB200000000000000000000c8A7223510467D8563",
+   "isin": "US7223041028",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/5d18e481ceb6b7612380035def60c670814b3801ab68e9b8f4e4c9598b4ceadd.png",
+   "price": 82.097,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 4.29,
+   "vol6": null,
+   "liq": 266.56,
+   "txns24": 1,
+   "fdv": 32839,
+   "mcap": 32839,
+   "supply": 400,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 89.15,
+   "underlying_chg": 2.85,
+   "premium": -7.91138530566462,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0xcaa69f5d571cc333fe3fe88d69c9833bf35ebac96e87fec63f36542e06214be6",
+   "score": 31.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.3,
+     "detail": "$266.56 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 1.7,
+     "detail": "$4.29 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.9,
+     "detail": "400 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-7.91% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "PDD Holdings Inc. (PDDc) scores 31/100 \u2014 thin. Price $82.10 on $4.29 of daily volume.",
+   "bulls": [
+    "Live liquidity of $266.56 on Base DEXs.",
+    "Trading at a 7.91% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($266.56) \u2014 larger orders will move the price.",
+    "Low 24h volume ($4.29) \u2014 few counterparties right now.",
+    "Only 1 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 53,
+   "symbol": "BIDUc",
+   "name": "Baidu, Inc.",
+   "contract": "0xb200000000000000000000d2b7D9aeE52F6C6BEf",
+   "isin": "US0567521085",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/1a0bfe6276bd8beb45ce7950895c37a138882d8c9bd59f777bba3471277a6f61.png",
+   "price": 68.79,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 6.38,
+   "vol6": null,
+   "liq": 214.35,
+   "txns24": 1,
+   "fdv": 27863,
+   "mcap": 27863,
+   "supply": 405,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 62.67,
+   "underlying_chg": -1.802,
+   "premium": 9.765438008616577,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x725956c89e20de48675262c2d26866da19a1811988b00c039e686f1d9693afcd",
+   "score": 31.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.0,
+     "detail": "$214.35 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.0,
+     "detail": "$6.38 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.9,
+     "detail": "405 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+9.77% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Baidu, Inc. (BIDUc) scores 31/100 \u2014 thin. Price $68.79 on $6.38 of daily volume.",
+   "bulls": [
+    "Live liquidity of $214.35 on Base DEXs.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($214.35) \u2014 larger orders will move the price.",
+    "Low 24h volume ($6.38) \u2014 few counterparties right now.",
+    "Trading at a 9.77% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 54,
+   "symbol": "VALEc",
+   "name": "Vale S.A.",
+   "contract": "0xB20000000000000000000063376b142C0764B489",
+   "isin": "US91912E1055",
+   "sector": "Materials",
+   "icon": "https://metadata.coinbase.com/equity_icons/4f7e35bb8f69121d81f921b472896929dde9dd00fce4976fea947b2231d8924c.png",
+   "price": 12.096,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10,
+   "vol6": null,
+   "liq": 35.48,
+   "txns24": 1,
+   "fdv": 42373,
+   "mcap": 42373,
+   "supply": 3503,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 10.21,
+   "underlying_chg": -0.098,
+   "premium": 18.472086190009797,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x3661657bf106b84d473353f7f077139307367b5c",
+   "score": 30.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.7,
+     "detail": "$35.48 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.3,
+     "detail": "$10.00 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.8,
+     "detail": "3,503 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+18.47% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Vale S.A. (VALEc) scores 31/100 \u2014 thin. Price $12.10 on $10.00 of daily volume.",
+   "bulls": [
+    "Live liquidity of $35.48 on Base DEXs.",
+    "Wide onchain float (3,503 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($35.48) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.00) \u2014 few counterparties right now.",
+    "Trading at a 18.47% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 55,
+   "symbol": "NVAXc",
+   "name": "Novavax Inc",
+   "contract": "0xB200000000000000000000C597c476FCf9Aed3a8",
+   "isin": "US6700024010",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/5f8bc2c935bff092a0621876088404e35d873e3c511a8570d91e17f77c80533e.png",
+   "price": 64.77,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 0.67,
+   "vol6": null,
+   "liq": 99.09,
+   "txns24": 1,
+   "fdv": 207443,
+   "mcap": 207443,
+   "supply": 3202.26930751,
+   "multiplier": 1,
+   "tenure": 71,
+   "underlying": 7.88,
+   "underlying_chg": -1.5,
+   "premium": 721.9543147208121,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x9ebaaad083d7645b0e07d9da000079989170b6a7ae92748950186dfe8d635099",
+   "score": 30.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 6.0,
+     "detail": "$99.09 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 0.8,
+     "detail": "$0.67 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 9.0,
+     "detail": "3,202 minted \u00b7 71d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+721.95% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Novavax Inc (NVAXc) scores 31/100 \u2014 thin. Price $64.77 on $0.67 of daily volume.",
+   "bulls": [
+    "Live liquidity of $99.09 on Base DEXs.",
+    "Wide onchain float (3,202 tokens minted).",
+    "Live on Base for 71 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($99.09) \u2014 larger orders will move the price.",
+    "Low 24h volume ($0.67) \u2014 few counterparties right now.",
+    "Trading at a 721.95% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 56,
+   "symbol": "HSAIc",
+   "name": "Hesai Group",
+   "contract": "0xb200000000000000000000f3049F4aa834b23b64",
+   "isin": "US4280501085",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/76b4909f9cef340820e980ece18569342af4045b091e447e681ac93dd2cc9d3f.png",
+   "price": 15.93,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10,
+   "vol6": null,
+   "liq": 40.73,
+   "txns24": 1,
+   "fdv": 45251,
+   "mcap": 45251,
+   "supply": 2840,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 12.59,
+   "underlying_chg": 2.608,
+   "premium": 26.528991262907063,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x1a915356dacaac1252fb63c4193b2dd1e5f136f6",
+   "score": 30.8,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.9,
+     "detail": "$40.73 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.3,
+     "detail": "$10.00 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.6,
+     "detail": "2,840 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+26.53% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Hesai Group (HSAIc) scores 31/100 \u2014 thin. Price $15.93 on $10.00 of daily volume.",
+   "bulls": [
+    "Live liquidity of $40.73 on Base DEXs.",
+    "Wide onchain float (2,840 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($40.73) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.00) \u2014 few counterparties right now.",
+    "Trading at a 26.53% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 57,
+   "symbol": "WENc",
+   "name": "Wendy's Co",
+   "contract": "0xB20000000000000000000044E3CD7a0E1028E57a",
+   "isin": "US95058W1009",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/7a8682560961723731658ecacaf7572293d641a4f92a87e58c8f923d45ae3669.png",
+   "price": 6.98,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10.98,
+   "vol6": null,
+   "liq": 27.69,
+   "txns24": 1,
+   "fdv": 21314,
+   "mcap": 21314,
+   "supply": 3052.53238697,
+   "multiplier": 1,
+   "tenure": 71,
+   "underlying": 9.28,
+   "underlying_chg": -4.231,
+   "premium": -24.784482758620683,
+   "dex": "uniswap",
+   "pair_url": "https://dexscreener.com/base/0x14829ff756378cc1ac9085bc2bb796a268b4573cfc13ebf7991d6f41d4bf6db3",
+   "score": 30.7,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.4,
+     "detail": "$27.69 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.4,
+     "detail": "$10.98 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.9,
+     "detail": "3,053 minted \u00b7 71d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-24.78% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Wendy's Co (WENc) scores 31/100 \u2014 thin. Price $6.98 on $10.98 of daily volume.",
+   "bulls": [
+    "Live liquidity of $27.69 on Base DEXs.",
+    "Trading at a 24.78% discount to the underlying share \u2014 a value entry on paper.",
+    "Wide onchain float (3,053 tokens minted)."
+   ],
+   "bears": [
+    "Thin liquidity ($27.69) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.98) \u2014 few counterparties right now.",
+    "Only 1 trades in 24h \u2014 activity is sparse."
+   ]
+  },
+  {
+   "rank": 58,
+   "symbol": "LIc",
+   "name": "Li Auto Inc.",
+   "contract": "0xb200000000000000000000D61eFD9F54A23ef9eB",
+   "isin": "US50202M1027",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/cbf1975c03a9e4ecc5446153f51501115dbd844962590c03fe5320341a10ab24.png",
+   "price": 13.66,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 10,
+   "vol6": null,
+   "liq": 27.32,
+   "txns24": 1,
+   "fdv": 38976,
+   "mcap": 38976,
+   "supply": 2852,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 10.72,
+   "underlying_chg": -6.212,
+   "premium": 27.425373134328357,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x606586b722ab48e2e1f81363de4a46d4113e7b5b",
+   "score": 30.3,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 4.4,
+     "detail": "$27.32 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.3,
+     "detail": "$10.00 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 8.6,
+     "detail": "2,852 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+27.43% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Li Auto Inc. (LIc) scores 30/100 \u2014 thin. Price $13.66 on $10.00 of daily volume.",
+   "bulls": [
+    "Live liquidity of $27.32 on Base DEXs.",
+    "Wide onchain float (2,852 tokens minted).",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($27.32) \u2014 larger orders will move the price.",
+    "Low 24h volume ($10.00) \u2014 few counterparties right now.",
+    "Trading at a 27.43% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 59,
+   "symbol": "ULc",
+   "name": "Unilever Plc",
+   "contract": "0xB200000000000000000000349ef3Aa93a0897476",
+   "isin": "US9047678035",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/229bef72405fb1665bac441ee932a9078b297fb1bb440ec5a71893c7e8427cf9.png",
+   "price": 168.67,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 20,
+   "vol6": null,
+   "liq": 44.62,
+   "txns24": 1,
+   "fdv": 95135,
+   "mcap": 95135,
+   "supply": 564,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 66.92,
+   "underlying_chg": -1.064,
+   "premium": 152.0472205618649,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x528c579b33edbab61785e636118531866c8feaff",
+   "score": 30.1,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 5.0,
+     "detail": "$44.62 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.9,
+     "detail": "$20.00 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 7.2,
+     "detail": "564 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+152.05% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Unilever Plc (ULc) scores 30/100 \u2014 thin. Price $168.67 on $20.00 of daily volume.",
+   "bulls": [
+    "Live liquidity of $44.62 on Base DEXs.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($44.62) \u2014 larger orders will move the price.",
+    "Low 24h volume ($20.00) \u2014 few counterparties right now.",
+    "Trading at a 152.05% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 60,
+   "symbol": "BUDc",
+   "name": "Anheuser-Busch InBev SA/NV",
+   "contract": "0xB200000000000000000000c36ce081Dd09e86cA2",
+   "isin": "US03524A1088",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/cacf41b617cd2d7fd725f96f339e5acb07c5841bc8aab1be80cc4a29145586c9.png",
+   "price": 89.083,
+   "chg24": null,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 20,
+   "vol6": null,
+   "liq": 50.28,
+   "txns24": 1,
+   "fdv": 37237,
+   "mcap": 37237,
+   "supply": 418,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 78.94,
+   "underlying_chg": -0.742,
+   "premium": 12.84899923992906,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0xd9ca199152ccbe421b56414e30becc80baf5269e",
+   "score": 30.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 5.2,
+     "detail": "$50.28 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 2.9,
+     "detail": "$20.00 vol / 1 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.0,
+     "detail": "no change data"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.9,
+     "detail": "418 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+12.85% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Anheuser-Busch InBev SA/NV (BUDc) scores 30/100 \u2014 thin. Price $89.08 on $20.00 of daily volume.",
+   "bulls": [
+    "Live liquidity of $50.28 on Base DEXs.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Thin liquidity ($50.28) \u2014 larger orders will move the price.",
+    "Low 24h volume ($20.00) \u2014 few counterparties right now.",
+    "Trading at a 12.85% premium to the underlying \u2014 you pay more than the share."
+   ]
+  },
+  {
+   "rank": 61,
+   "symbol": "SAPc",
+   "name": "SAP SE",
+   "contract": "0xb200000000000000000000da6F64c306234127E0",
+   "isin": "US8030542042",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/7c2c9745cb4ea3c24be66107262f3b0578cdd24573a66293fe201e94c1457b1c.png",
+   "price": 223.56,
+   "chg24": -0.54,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 2.07,
+   "vol6": null,
+   "liq": 73.61,
+   "txns24": 2,
+   "fdv": 33087,
+   "mcap": 33087,
+   "supply": 148,
+   "multiplier": 1,
+   "tenure": 61,
+   "underlying": 209.07,
+   "underlying_chg": 1.792,
+   "premium": 6.930693069306937,
+   "dex": "aerodrome",
+   "pair_url": "https://dexscreener.com/base/0x5f85d0a6cf143284a9efe4c35116d109b73054f0",
+   "score": 28.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 5.7,
+     "detail": "$73.61 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 1.5,
+     "detail": "$2.07 vol / 2 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 9.8,
+     "detail": "-0.54% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.0,
+     "detail": "148 minted \u00b7 61d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "+6.93% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "SAP SE (SAPc) scores 28/100 \u2014 thin. Price $223.56 (-0.54% 24h) on $2.07 of daily volume and $73.61 liquidity.",
+   "bulls": [
+    "Live liquidity of $73.61 on Base DEXs.",
+    "Live on Base for 61 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -0.54% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($73.61) \u2014 larger orders will move the price.",
+    "Low 24h volume ($2.07) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 62,
+   "symbol": "RBLXc",
+   "name": "Roblox Corporation",
+   "contract": "0xB2000000000000000000005bd7AE89b9E6189Bb5",
+   "isin": "US7710491033",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/3cdc2d066a939dfe182dabb2e3093b645af837e60afd95ca12fd3cdd9c226f17.png",
+   "price": 34.36,
+   "chg24": -18.29,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 88.97,
+   "vol6": null,
+   "liq": 372.61,
+   "txns24": 4,
+   "fdv": 2523,
+   "mcap": 2523,
+   "supply": 73.40046308,
+   "multiplier": 1,
+   "tenure": 72,
+   "underlying": 68.43,
+   "underlying_chg": 6.093,
+   "premium": -49.78810463247114,
+   "dex": "aero",
+   "pair_url": "https://dexscreener.com/base/0x62f947ca5db75f26e70cbe1791a05dfc9e44c7d2",
+   "score": 27.0,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 7.8,
+     "detail": "$372.61 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 4.6,
+     "detail": "$88.97 vol / 4 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 3.9,
+     "detail": "-18.29% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 5.7,
+     "detail": "73 minted \u00b7 72d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-49.79% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Roblox Corporation (RBLXc) scores 27/100 \u2014 thin. Price $34.36 (-18.29% 24h) on $88.97 of daily volume and $372.61 liquidity.",
+   "bulls": [
+    "Live liquidity of $372.61 on Base DEXs.",
+    "Trading at a 49.79% discount to the underlying share \u2014 a value entry on paper.",
+    "Live on Base for 72 days \u2014 one of the earlier listings."
+   ],
+   "bears": [
+    "Down -18.29% in the last 24h \u2014 short-term momentum is negative.",
+    "Thin liquidity ($372.61) \u2014 larger orders will move the price.",
+    "Low 24h volume ($88.97) \u2014 few counterparties right now."
+   ]
+  },
+  {
+   "rank": 63,
+   "symbol": "DUOLc",
+   "name": "Duolingo, Inc.",
+   "contract": "0xb200000000000000000000A613D12dEAfBBb1Db7",
+   "isin": "US26603R1068",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/ff66ef3199719715b106d78ecfe5bf048afc9079ab93e51e01cad12021c26221.png",
+   "price": 153.75,
+   "chg24": 0.43,
+   "chg6": null,
+   "chg1": null,
+   "vol24": 1.87,
+   "vol6": null,
+   "liq": 5.46,
+   "txns24": 2,
+   "fdv": 26268,
+   "mcap": 26268,
+   "supply": 170.843144,
+   "multiplier": 1,
+   "tenure": 71,
+   "underlying": 165.65,
+   "underlying_chg": 1.676,
+   "premium": -7.183821309990945,
+   "dex": "aerodrome",
+   "pair_url": "https://dexscreener.com/base/0xcd6caba6dbc490f2a4ccdb33836030e1600f46c0",
+   "score": 25.5,
+   "signals": [
+    {
+     "name": "Liquidity",
+     "score": 2.4,
+     "detail": "$5.46 on DEXs"
+    },
+    {
+     "name": "Activity",
+     "score": 1.5,
+     "detail": "$1.87 vol / 2 trades (24h)"
+    },
+    {
+     "name": "Momentum",
+     "score": 10.1,
+     "detail": "+0.43% 24h / +nan% 6h"
+    },
+    {
+     "name": "Adoption",
+     "score": 6.4,
+     "detail": "171 minted \u00b7 71d live"
+    },
+    {
+     "name": "Fair value",
+     "score": 5,
+     "detail": "-7.18% vs underlying"
+    }
+   ],
+   "verdict": "Thin",
+   "vclass": "thin",
+   "thesis": "Duolingo, Inc. (DUOLc) scores 25/100 \u2014 thin. Price $153.75 (+0.43% 24h) on $1.87 of daily volume and $5.46 liquidity.",
+   "bulls": [
+    "Live liquidity of $5.46 on Base DEXs.",
+    "Positive 24h momentum (+0.43%).",
+    "Trading at a 7.18% discount to the underlying share \u2014 a value entry on paper."
+   ],
+   "bears": [
+    "Thin liquidity ($5.46) \u2014 larger orders will move the price.",
+    "Low 24h volume ($1.87) \u2014 few counterparties right now.",
+    "Only 2 trades in 24h \u2014 activity is sparse."
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "symbol": "PLUGc",
+   "name": "Plug Power Inc.",
+   "contract": "0xB200000000000000000000C6dbAe193C95C4E056",
+   "isin": "US72919P2020",
+   "sector": "Energy",
+   "icon": "https://metadata.coinbase.com/equity_icons/9bf76643cc6620e300e61a9dbd8c9f0b380e06da8b799e107cf1bf44eae34fcc.png",
+   "supply": 20200,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "OPENc",
+   "name": "Opendoor Technologies Inc.",
+   "contract": "0xb200000000000000000000259694B27Bf052E7d7",
+   "isin": "US6837121036",
+   "sector": "Real Estate",
+   "icon": "https://metadata.coinbase.com/equity_icons/12446573d37291930d486bb7f1f380125aa270aa9989b1e8b60b60529946e765.png",
+   "supply": 19800,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "DJTc",
+   "name": "Trump Media & Technology Group Corp.",
+   "contract": "0xb200000000000000000000428E3a3eebBb20692B",
+   "isin": "US25400Q1058",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/eb816a29bbe55360569198a1a25f02299c0272504161766c10a25b3d9c58774a.png",
+   "supply": 12337.7700557,
+   "multiplier": 1,
+   "tenure": 76
+  },
+  {
+   "symbol": "WOOFc",
+   "name": "Petco Health and Wellness Company, Inc.",
+   "contract": "0xB200000000000000000000b5e07d13B2D68D60Dd",
+   "isin": "US71601V1052",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/b2976c842b4ada965569b9f468f0c5c670ef91da5ae32da9ec52bb7f1991c3ee.png",
+   "supply": 10100,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "SOUNc",
+   "name": "SoundHound AI, Inc.",
+   "contract": "0xB2000000000000000000002137743D4a01Fe4e88",
+   "isin": "US8361001071",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9fd38760895467cb7177810563240bc13c9ba1b4727efb4a43ed6aa3c354a7b5.png",
+   "supply": 9453.93243255,
+   "multiplier": 1,
+   "tenure": 71
+  },
+  {
+   "symbol": "AMCc",
+   "name": "AMC Entertainment Holdings, Inc.",
+   "contract": "0xB200000000000000000000CD7e6b8042cb7c2BB5",
+   "isin": "US00165C3025",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/691748c6073e5e7805376a4d6ca07ac0080d0ed215010a53587ee964641fbf43.png",
+   "supply": 9261.84104696,
+   "multiplier": 1,
+   "tenure": 47
+  },
+  {
+   "symbol": "DNUTc",
+   "name": "Krispy Kreme, Inc.",
+   "contract": "0xB2000000000000000000005c41b0018612629072",
+   "isin": "US50101L1061",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/3e9c7099fb23ec147d68098e178c23f5e1063ff1b553fdaaf5c8fe5ec7812a0b.png",
+   "supply": 7740,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "QSc",
+   "name": "QuantumScape Corporation",
+   "contract": "0xb200000000000000000000bD938fa95e3E20c5A1",
+   "isin": "US74767V1098",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/dbdc5e0d1781e472ca8af4d320d1a7b56423bdb0a48870c1fc10202686972dc7.png",
+   "supply": 7540,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "RXRXc",
+   "name": "Recursion Pharmaceuticals, Inc.",
+   "contract": "0xb200000000000000000000501Ef81F911eB57656",
+   "isin": "US75629V1044",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/ea5b83bd26a2df52c87981a56d631ec90fd56b03f8ea0a99025d0aac3a973e4a.png",
+   "supply": 7510,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "ACHRc",
+   "name": "Archer Aviation Inc.",
+   "contract": "0xb2000000000000000000008a494D531D88cF55d6",
+   "isin": "US03945R1023",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/ec8ecf4b4f6b2f3cb8f9de9507d9ea808a438a60b96d382cf8cb78b27c63ec77.png",
+   "supply": 7240,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "CLOVc",
+   "name": "Clover Health Investments, Corp.",
+   "contract": "0xb20000000000000000000055e63C4c1cDC6b7A36",
+   "isin": "US18914F1030",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/039d122bd7ff5dadafcb09b5c99d41d4306d60401c417c68f0a021e3736bce02.png",
+   "supply": 6510,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "SMRc",
+   "name": "NuScale Power Corporation",
+   "contract": "0xb200000000000000000000978546Fe604b8dcbC6",
+   "isin": "US67079K1007",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/fa08e923a6853f402583ce7428f73772d6d85363592a98df76dbc5fd2fdd1536.png",
+   "supply": 6490,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "RUMc",
+   "name": "RUM Group Inc.",
+   "contract": "0xb2000000000000000000000F28146Eb28ea2835B",
+   "isin": "US78137L1052",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/fda34b956229ed86b171f0f342c5d820d58fa712e0559f5243793ef98e7dfbe4.png",
+   "supply": 6080,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "AURc",
+   "name": "Aurora Innovation, Inc.",
+   "contract": "0xb200000000000000000000cF62D7125cC77D2F96",
+   "isin": "US0517741072",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/1a3330880dce92b394f59647e90bad112f69ebe401aed8cbc3b5a3d46565dfd0.png",
+   "supply": 5980,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "UAAc",
+   "name": "Under Armour, Inc.",
+   "contract": "0xb200000000000000000000879A74C76C73a27d71",
+   "isin": "US9043111072",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4441d4b1824a4a8ff41a9665a8c53fdf540ff2c3a5183a260b75d1313ac82064.png",
+   "supply": 5490,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "SBETc",
+   "name": "Sharplink, Inc.",
+   "contract": "0xb200000000000000000000559eC0BEdaacf436eA",
+   "isin": "US8200144058",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 5050,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "CLSKc",
+   "name": "CleanSpark, Inc.",
+   "contract": "0xB200000000000000000000fa63cFFF5c794dbB95",
+   "isin": "US18452B2097",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/990ee179c29aa2c0081aa80aaf85461826e726706956e8f726f47a9d324a9b8a.png",
+   "supply": 4830,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "FLNCc",
+   "name": "Fluence Energy, Inc.",
+   "contract": "0xB200000000000000000000695b10DD3E1B0EA070",
+   "isin": "US34379V1035",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/6af31fa1fe4629ac1795ab9319574393a7ce2f7d2740c4b95f5be3b219a2a7de.png",
+   "supply": 4780,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "SNAPc",
+   "name": "Snap Inc.",
+   "contract": "0xb2000000000000000000003F265aB1f74Dd89AC0",
+   "isin": "US83304A1060",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/37740040f93946f33ca80a4a0b99e221ae42d2b01c05372a1fc3bda78711567c.png",
+   "supply": 4640,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "MARAc",
+   "name": "MARA Holdings, Inc.",
+   "contract": "0xB200000000000000000000a310e034E09186Fb2d",
+   "isin": "US5657881067",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/d889a9b4a3f8cdca76fba1983718d4a6def65e87984ed79451577d99248d5621.png",
+   "supply": 4609.99998356,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "CIFRc",
+   "name": "Cipher Digital Inc.",
+   "contract": "0xB200000000000000000000690275843B6e246286",
+   "isin": "US17253J1060",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/921f1d48585625dde39570f4e406d9f019e1189be2b92dae5be6a7b7ec540212.png",
+   "supply": 4540,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "IBRXc",
+   "name": "ImmunityBio, Inc.",
+   "contract": "0xB20000000000000000000077D13D6c79B6C11c5A",
+   "isin": "US45256X1037",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/961698841f64be9b00b74675f116d9b348995b0f2b840cb6f9e007c2128a9fc6.png",
+   "supply": 4460,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "PTONc",
+   "name": "Peloton Interactive, Inc.",
+   "contract": "0xB2000000000000000000009272A491812842Aa84",
+   "isin": "US70614W1009",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/0fc4178ac460d7b526d06d03f2e5045c03de0966f23b39012fc552ec5d9a6724.png",
+   "supply": 4417.83166189,
+   "multiplier": 1,
+   "tenure": 71
+  },
+  {
+   "symbol": "AIc",
+   "name": "C3.ai, Inc.",
+   "contract": "0xb20000000000000000000072B5C2B2D18Ee8A2a5",
+   "isin": "US12468P1049",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/74b8e85b0a872f54af0eb24ca000a896d8f533bd71b44c2641cdcc617ce4ee25.png",
+   "supply": 3700,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PUMPc",
+   "name": "ProPetro Holding Corp.",
+   "contract": "0xB200000000000000000000E1b0b17fD671771813",
+   "isin": "US74347M1080",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/cde9ab614d776cf7c9ee26cbe921029694331ea885d7aa1c6257a16b2509d9d0.png",
+   "supply": 3600,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "RDWc",
+   "name": "Redwire Corporation",
+   "contract": "0xB200000000000000000000cd7dFaef0423F1f103",
+   "isin": "US75776W1036",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/dcee73ecc05f3769d7b13364dfe2f643b2970444c74519deada1b887f38cbf0e.png",
+   "supply": 3540,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "RUNc",
+   "name": "Sunrun Inc.",
+   "contract": "0xb200000000000000000000b1b9200405Fb52A8cF",
+   "isin": "US86771W1053",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/b5975ef0827957f26349b364948faa820cc4b1f720f94d546eb0679427141eb7.png",
+   "supply": 3500,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "WWc",
+   "name": "WW International, Inc.",
+   "contract": "0xb20000000000000000000089221e238277d52515",
+   "isin": "US98262P2002",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/477529de304b588a517c285b9004876a92b333303f2582e17b3f7722972cd637.png",
+   "supply": 3190,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "KODKc",
+   "name": "Eastman Kodak Company",
+   "contract": "0xb200000000000000000000a63E35E673e3776B88",
+   "isin": "US2774614067",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/1236bd46fd318a408d1d75b254af9796f6c04b42025da29c843f72b717708191.png",
+   "supply": 3090,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "NVTSc",
+   "name": "Navitas Semiconductor Corporation",
+   "contract": "0xb2000000000000000000002a0EC8F8861cE98983",
+   "isin": "US63942X1063",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/9c628265e84c62facf7b0449d7705d1d40eb54dc3f81e4301934229242c81358.png",
+   "supply": 3060,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PURRc",
+   "name": "Hyperliquid Strategies Inc",
+   "contract": "0xB20000000000000000000065ca0F772a5502E976",
+   "isin": "US44916Y1064",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 3010,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "RGTIc",
+   "name": "Rigetti Computing, Inc.",
+   "contract": "0xb200000000000000000000C22fFF2785Bb27b39A",
+   "isin": "US76655K1034",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9b802f56dc1c9921ac0e8b31c158a4083f301f96ae91e1b5665bdbe3b9ae5987.png",
+   "supply": 2520,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "SANc",
+   "name": "Banco Santander, S.A.",
+   "contract": "0xB20000000000000000000017BB66E9301E913A99",
+   "isin": "US05964H1059",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/e93fcbab94f33ba761eac1c4fc0c0ecee04e30abb9c9f732af807550c7444e14.png",
+   "supply": 2491,
+   "multiplier": 1.0105710788687274,
+   "tenure": 61
+  },
+  {
+   "symbol": "WULFc",
+   "name": "TeraWulf Inc.",
+   "contract": "0xb200000000000000000000432a1d2Bd864ACEc82",
+   "isin": "US88080T1043",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/8c4cfd6ed235405fcfb9c315b8ad81e1d0f91fc09aa1031775906e86d405a7a3.png",
+   "supply": 2490,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "INFQc",
+   "name": "Infleqtion, Inc.",
+   "contract": "0xb200000000000000000000b387255897C96fA9B1",
+   "isin": "US45676K1034",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 2480,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "QBTSc",
+   "name": "D-Wave Quantum Inc.",
+   "contract": "0xb2000000000000000000000d46361d597f543d06",
+   "isin": "US26740W1099",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4e4e60b7fcaaa07c2ae6b9d4ad8f66369c287684dd11c0e28555497a5844e568.png",
+   "supply": 2340,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PATHc",
+   "name": "UiPath, Inc.",
+   "contract": "0xB2000000000000000000006D02167C4864e72bD2",
+   "isin": "US90364P1057",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4553bb75e778abd67ae220b3c95fcaa0f4379c9fbb30b2805fb32859f4ce501f.png",
+   "supply": 2330,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "COMPc",
+   "name": "Compass, Inc.",
+   "contract": "0xB200000000000000000000A1d16a625A68F38811",
+   "isin": "US20464U1007",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/3d48bde7574d73878c2a265b205b9f866d4902c075446252e5fe408b039dd6c4.png",
+   "supply": 2290,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "RIVNc",
+   "name": "Rivian Automotive, Inc.",
+   "contract": "0xB2000000000000000000003e4249C65bd6c037d9",
+   "isin": "US76954A1034",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/e409b0b7fe4bdbd5582620977c1d723c81164953b9e5fb449a293b2a77121bb8.png",
+   "supply": 2232.42655743,
+   "multiplier": 1,
+   "tenure": 47
+  },
+  {
+   "symbol": "NTLAc",
+   "name": "Intellia Therapeutics, Inc.",
+   "contract": "0xB20000000000000000000054a4a3659B55272125",
+   "isin": "US45826J1051",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/96d555d8d2c7702da0de5b46dfcc46969432ffc789a658040c08c7cd26242073.png",
+   "supply": 2220,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "Fc",
+   "name": "Ford Motor Company",
+   "contract": "0xB200000000000000000000CE4f8fC7ba5cA0359b",
+   "isin": "US3453708600",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/8976915b6496c0e64ae96508da8b9ce1501228275731258ad1a6c6ed0bed37c7.png",
+   "supply": 2210,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "LUNRc",
+   "name": "Intuitive Machines, Inc.",
+   "contract": "0xB200000000000000000000674E1325DBdF06B309",
+   "isin": "US46125A1007",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/a92d5d26d846f00762fde82630fcd0a7cd934ad60a74d9fe6af5a76338baefd3.png",
+   "supply": 2190,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "CLFc",
+   "name": "Cleveland-Cliffs Inc.",
+   "contract": "0xb200000000000000000000bf75A42183508f2614",
+   "isin": "US1858991011",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/a89aa13639a7487eacf6eb9cd627503d9df968595776dc161981f2e74bee3d25.png",
+   "supply": 2180,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "FUNc",
+   "name": "Six Flags Entertainment Corporation",
+   "contract": "0xb2000000000000000000000199aE48796c61909e",
+   "isin": "US83001C1080",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/c4d4e396530ee18adc35da49f735bb3867ff3f90e0adfd265ef4fbef5b584c75.png",
+   "supply": 2080,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PLc",
+   "name": "Planet Labs PBC",
+   "contract": "0xB200000000000000000000cB6B2f4e33f0471556",
+   "isin": "US72703X1063",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/764f3ce3af3cc0821c820656d9930ba548835f4455c9cc0bdc2b871aeaac0df5.png",
+   "supply": 2070,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "BMNRc",
+   "name": "BitMine Immersion Technologies, Inc.",
+   "contract": "0xB200000000000000000000eA2df44A307CaB279C",
+   "isin": "US09175A2069",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/575166a4a31d422fbfa792b557cb89072bdfad064bc09c6e4648064bb3f67914.png",
+   "supply": 2010.52705231,
+   "multiplier": 1,
+   "tenure": 44
+  },
+  {
+   "symbol": "QXOc",
+   "name": "QXO, Inc.",
+   "contract": "0xB2000000000000000000000Cd31253817b36f88a",
+   "isin": "US82846H4056",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/76e8c033699c82738072f1729a370ac22680edf24524a7d25fa91e18eacebca9.png",
+   "supply": 2000,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "AALc",
+   "name": "American Airlines Group Inc.",
+   "contract": "0xB2000000000000000000004FeB8D277Dd14b08Bb",
+   "isin": "US02376R1023",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/42a66b904b55a1f2c7e44d616f89fd7a1cd7fbe1d67c6678af9245110d4ae9b0.png",
+   "supply": 1990,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "SMPLc",
+   "name": "The Simply Good Foods Company",
+   "contract": "0xB2000000000000000000001409f816682b7772b7",
+   "isin": "US82900L1026",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/bb5b6db40535a12593bc151a8df38fbe094c8fa95ed5f52ba03ab64b7be7cbbb.png",
+   "supply": 1980,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "CORZc",
+   "name": "Core Scientific, Inc.",
+   "contract": "0xB2000000000000000000001aaa9010Cd65f82c5E",
+   "isin": "US21874A1060",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/ecdd72d1af9258e50008ab2a4f8bb4e814b4e0fa9e5a00ddcbe2d6e2dbf6828c.png",
+   "supply": 1980,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "GLXYc",
+   "name": "Galaxy Digital Inc.",
+   "contract": "0xB2000000000000000000006de7888c3FffD803ac",
+   "isin": "US36317J2096",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/5552ece21c7080f00f1e554dc82e226841ae65e625622eaa00a2ca847e22df2b.png",
+   "supply": 1970,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "SOFIc",
+   "name": "SoFi Technologies, Inc.",
+   "contract": "0xB2000000000000000000003eF37a7c863DC1482A",
+   "isin": "US83406F1021",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4f3e0d19c776dfb813ddd0ef80f1edd6da128dee3971fccaa10707e1fd1d1996.png",
+   "supply": 1958.55365474,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "SGc",
+   "name": "Sweetgreen, Inc.",
+   "contract": "0xB200000000000000000000b57f99Acec3A7490D0",
+   "isin": "US87043Q1085",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/ac2eaf5a52a092935837e6c11177b3199c6c10dab7f8c26ca0d4c6d2b882c8d0.png",
+   "supply": 1870,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "APLDc",
+   "name": "Applied Digital Corporation",
+   "contract": "0xb2000000000000000000007Cbdf8fa3861E51721",
+   "isin": "US0381692070",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9a09558f5c7288e2476322392faad6c88052aec6af7a156dff26ff38c259e543.png",
+   "supply": 1720,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "TTDc",
+   "name": "The Trade Desk, Inc.",
+   "contract": "0xB2000000000000000000008baF7bb82e4C37743f",
+   "isin": "US88339J1051",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/d970b958126644d80b338172d4952891a64c309fc3b82cf57362ae4f2c663f8a.png",
+   "supply": 1690,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "SRPTc",
+   "name": "Sarepta Therapeutics, Inc.",
+   "contract": "0xB200000000000000000000964b7F3f335d7e70B5",
+   "isin": "US8036071004",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/b74692a0c8b12db4011b586dbd2cc0e863709ca6f119faaad3b9bbe319ede13b.png",
+   "supply": 1640,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "RKTc",
+   "name": "Rocket Companies, Inc.",
+   "contract": "0xb200000000000000000000000D3176ee4af1102d",
+   "isin": "US77311W1018",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4dde0edccaaf5a6e62a814beeef58402cc8a1aba58ca6aab50f65b2ae28d1127.png",
+   "supply": 1630,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "SWBIc",
+   "name": "Smith & Wesson Brands, Inc.",
+   "contract": "0xb2000000000000000000003FE90a64263B7F9E74",
+   "isin": "US8317541063",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/e6196bb22f98ffd083cf2611d68c0d5e6ff5c712f257b4195cdcbe461dbdf730.png",
+   "supply": 1600,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "RIOTc",
+   "name": "Riot Platforms, Inc.",
+   "contract": "0xb200000000000000000000bd0C7627b663c581A6",
+   "isin": "US7672921050",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/fa1d2d3ff5f612941f77718f48b7bbc7dfb3e4b960cc85f1de85ddbe1792ab47.png",
+   "supply": 1500,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "LYFTc",
+   "name": "Lyft, Inc.",
+   "contract": "0xB20000000000000000000005717Baa337022c782",
+   "isin": "US55087P1049",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4a98158f65a436fb2aa84543576ef1e3fc59c8d546df145d379697b1f0850d40.png",
+   "supply": 1470,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "UPSTc",
+   "name": "Upstart Holdings, Inc.",
+   "contract": "0xB2000000000000000000007A8a3Ab2d3b319036D",
+   "isin": "US91680M1071",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/71de6c33bd0e63fd6fdafb8fad1d807e8f3c94aaf5e2d0cb48d2dc355376a1cf.png",
+   "supply": 1470,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "FIGc",
+   "name": "Figma, Inc.",
+   "contract": "0xb2000000000000000000003Fa80315bFd87eFed8",
+   "isin": "US3168411052",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/a11a12aec7fb79bad068920259f0ebc9e6e790a64cb7f7b9d5359508980e235a.png",
+   "supply": 1400,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "HYMCc",
+   "name": "Hycroft Mining Holding Corporation",
+   "contract": "0xb200000000000000000000fbC17101E786511A5E",
+   "isin": "US44862P2083",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/0454218cb9c2664d6dfc1b27a98980d105219d19a7efffc492a3f8848aff1392.png",
+   "supply": 1380,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PZZAc",
+   "name": "Papa John\u2019s International, Inc.",
+   "contract": "0xb20000000000000000000068987dacde1dB79Cd4",
+   "isin": "US6988131024",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/0a00d14b4caa708d6beacbeaa6e3708e495f98721c182169a80577684e36649f.png",
+   "supply": 1310,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "CHWYc",
+   "name": "Chewy, Inc.",
+   "contract": "0xb200000000000000000000A5E12a1842DfcDb118",
+   "isin": "US16679L1098",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/3b01a6e80291e57ee4cba2462a721911b9a40555a2d48da290d841348c25fe31.png",
+   "supply": 1220,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "PRc",
+   "name": "Permian Resources Corporation",
+   "contract": "0xB200000000000000000000a0390525880C1ac72B",
+   "isin": "US71424F1057",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/d6f78e3cd94bcd548bfb300c875090b51074f70186fdc5f32d04afba7ecfc128.png",
+   "supply": 1170,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "FLYc",
+   "name": "Firefly Aerospace Inc.",
+   "contract": "0xB2000000000000000000004fc7a0C25178A0D633",
+   "isin": "US31816X1063",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/e433bbc3151aabc39daaedbc7a2702754da69d3e55f6c0b87f081e18833a0f34.png",
+   "supply": 1170,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "VOYGc",
+   "name": "Voyager Technologies, Inc.",
+   "contract": "0xb2000000000000000000004F13a2441D3C82eE54",
+   "isin": "US92892B1035",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 1160,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "AEOc",
+   "name": "American Eagle Outfitters, Inc.",
+   "contract": "0xB2000000000000000000006064f8EC027f042294",
+   "isin": "US02553E1064",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/bf1757c5584a85325327533f7bbcc617efd47d2f20f8baf169c069a3265d87ca.png",
+   "supply": 1130,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "WOLFc",
+   "name": "Wolfspeed, Inc.",
+   "contract": "0xB2000000000000000000008Df9Bc22Db1d7dA2a5",
+   "isin": "US97785W1062",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/f8765047f39789098736c000fc4b342aaac09ad5922364fb0bba1d61d5fc3c14.png",
+   "supply": 1120,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "ENPHc",
+   "name": "Enphase Energy, Inc.",
+   "contract": "0xB2000000000000000000007a90b2D9Ed101035A8",
+   "isin": "US29355A1079",
+   "sector": "Energy",
+   "icon": "https://metadata.coinbase.com/equity_icons/220762aafa4e62d4fc771a4555da809ee2519106a479f56a05f70b7022b95e73.png",
+   "supply": 1110,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "GAPc",
+   "name": "The Gap, Inc.",
+   "contract": "0xb200000000000000000000bBA79A25EdfD4B66c0",
+   "isin": "US3647601083",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/98bf8b0015ccc82e215108684034840a222902202f2290376da763e73d0a434e.png",
+   "supply": 1080,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "OKLOc",
+   "name": "Oklo Inc.",
+   "contract": "0xB2000000000000000000009188EDFd2FCc8cc81e",
+   "isin": "US02156V1098",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/a0c03efbcf9c7671a4a5ba51393c7518f37bdae805369ee1f3f41fa2aef980d6.png",
+   "supply": 1080,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "IONQc",
+   "name": "IonQ, Inc.",
+   "contract": "0xb20000000000000000000058F143099d5F79b0ec",
+   "isin": "US46222L1089",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/02050a1f2b86b92e0a3bda18e75bea2e6f3321b007b959d332a17a3bf09433cd.png",
+   "supply": 1060,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "SMCIc",
+   "name": "Super Micro Computer, Inc.",
+   "contract": "0xB20000000000000000000065F11d53A1e442bB84",
+   "isin": "US86800U3023",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/5383707d303514bdefb7c7b60232cdad19bf51731ee8aee41101c3bb0c8fd1e6.png",
+   "supply": 1030,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "ASTSc",
+   "name": "AST SpaceMobile, Inc.",
+   "contract": "0xB200000000000000000000B1a29cF17A1819288a",
+   "isin": "US00217D1000",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/698ccf1c9cd70aa267c525b6ead3a76a28e33885e24219bee0425d12311f5722.png",
+   "supply": 1003.16528914,
+   "multiplier": 1,
+   "tenure": 72
+  },
+  {
+   "symbol": "CMCSAc",
+   "name": "Comcast Corporation",
+   "contract": "0xb2000000000000000000003bd46dbdE905508B16",
+   "isin": "US20030N1019",
+   "sector": "Media & Comms",
+   "icon": "https://metadata.coinbase.com/equity_icons/9087febf8a80e2db588a60e419bd6704465ec4eb8461884eb5a4a99ebe546c60.png",
+   "supply": 972,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "KSSc",
+   "name": "Kohl's Corporation",
+   "contract": "0xB200000000000000000000105A1f43ff3605C5De",
+   "isin": "US5002551043",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/c9902520bd33cba3df2aca2baa62d1e99043fca3bb88e6387b596194c9627254.png",
+   "supply": 936,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "FIGRc",
+   "name": "Figure Technology Solutions, Inc.",
+   "contract": "0xb2000000000000000000005A41bef59807119850",
+   "isin": "US3493811034",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 905,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "HPQc",
+   "name": "HP Inc.",
+   "contract": "0xB2000000000000000000009a3602cF5d020afA98",
+   "isin": "US40434L1052",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/bc682656824c3a35ec0a710fc066e18a40ed69d47e9024dd1e14e619be9ba123.png",
+   "supply": 803,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "OUSTc",
+   "name": "Ouster, Inc.",
+   "contract": "0xB200000000000000000000314B9f5F580168766a",
+   "isin": "US68989M2026",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/415b579e4e0252bb85277c3a6e204f4dca9a2c407db8d4e7b0521704d718147e.png",
+   "supply": 785,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "KRMNc",
+   "name": "Karman Holdings Inc.",
+   "contract": "0xB200000000000000000000A70e43DfF7aCC203B0",
+   "isin": "US4859241048",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 781,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "CELHc",
+   "name": "Celsius Holdings, Inc.",
+   "contract": "0xB2000000000000000000004161B4168d03841511",
+   "isin": "US15118V2079",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/2868c17965826915adbdcd0a2f21fe4f08dadd00f5ab51fc571ced0c04145ebc.png",
+   "supply": 767,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "VKTXc",
+   "name": "Viking Therapeutics, Inc.",
+   "contract": "0xb200000000000000000000979eF4Dd6A001b58b1",
+   "isin": "US92686J1060",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/03bd0dfebaec70a477a85b63dd448ab2ab77db5d47b2e8fb173a26540d0862da.png",
+   "supply": 761,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "MPc",
+   "name": "MP Materials Corp.",
+   "contract": "0xB2000000000000000000003958003d801724F9d3",
+   "isin": "US5533681012",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/a9692ca246683314dfc7a2b4e05c8b5c0a630d9075aaf3e8fa541873e718847a.png",
+   "supply": 750,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "HOGc",
+   "name": "Harley-Davidson, Inc.",
+   "contract": "0xB2000000000000000000001FaA7Fa5eF4184eDE5",
+   "isin": "US4128221086",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9a90166a0114e6ba5e5c1d040a223f2963960a8f85031b6c813178e9ed172d20.png",
+   "supply": 749,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "AMKRc",
+   "name": "Amkor Technology, Inc.",
+   "contract": "0xb2000000000000000000002C8b0e3d7Ff26f81a0",
+   "isin": "US0316521006",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/4034acc771c0aece5897b38efbf035eb6d3eb2031e58ed865e04f461846c3983.png",
+   "supply": 747,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "CMGc",
+   "name": "Chipotle Mexican Grill, Inc.",
+   "contract": "0xB200000000000000000000E4A60215E10D6D8c2b",
+   "isin": "US1696561059",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/300ce94ee02e14c80967bd951ff322c299ae0c08e493fe9f3b24336d5c36cb7a.png",
+   "supply": 715,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "BROSc",
+   "name": "Dutch Bros Inc.",
+   "contract": "0xB2000000000000000000001ECFAcCd9047D3B544",
+   "isin": "US26701L1008",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/d3efcf287c7ec148d9b2bc5c0ebd2b4156ba08f32a7f2f30014ddb9c64bd9470.png",
+   "supply": 693,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "YETIc",
+   "name": "YETI Holdings, Inc.",
+   "contract": "0xb200000000000000000000613C15F118DF2b189B",
+   "isin": "US98585X1046",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/8c3df8ee16a304f542666931a260c1105f39da43bade16172e0f2a5a02a3392e.png",
+   "supply": 677,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "FIZZc",
+   "name": "National Beverage Corp.",
+   "contract": "0xB200000000000000000000ee6fD7De967ea1A0DC",
+   "isin": "US6350171061",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/cce682fdc846c7c20c15f7794093d0fba49cdaf0c86dfe8fc6e80ccf025e0e89.png",
+   "supply": 667,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "VVVc",
+   "name": "Valvoline Inc",
+   "contract": "0xb200000000000000000000FEC679b39992F67627",
+   "isin": "US92047W1018",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/d6295fc189eed989c317fe8e4cc480ca45e2eab094523f71c15c0bbf3628dfe5.png",
+   "supply": 641,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "TAPc",
+   "name": "Molson Coors Beverage Company",
+   "contract": "0xb200000000000000000000e0B9460c97F38f412F",
+   "isin": "US60871R2094",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/5d87f5d2b8e9ee5046fa486261c5ceee16eab8eddcf7111aded2b328fe4fcf9f.png",
+   "supply": 610,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "GTLBc",
+   "name": "GitLab Inc.",
+   "contract": "0xb200000000000000000000df14B76C292A32982d",
+   "isin": "US37637K1088",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/37461e3b635e940be37345519b30eac496adca6f6f18c165b5b0f4c69c13c2b2.png",
+   "supply": 575,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "MNSTc",
+   "name": "Monster Beverage Corporation",
+   "contract": "0xb2000000000000000000005BCdE0a6926919FEF9",
+   "isin": "US61174X1090",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/607d84c3f2f7dc59fbb9bcf3b497700136c9032f3ffea3887867040cbb10a919.png",
+   "supply": 551,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "HPEc",
+   "name": "Hewlett Packard Enterprise Company",
+   "contract": "0xB200000000000000000000d8aEccF70906AB125d",
+   "isin": "US42824C1099",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/497952e05959cd9aac703410125841a6b808970b3949805eecf0d1e4de13acdc.png",
+   "supply": 538,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "LUVc",
+   "name": "Southwest Airlines Company",
+   "contract": "0xb200000000000000000000d5c0393796E92FCAB0",
+   "isin": "US8447411088",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/952b9751ce8681171b10e1f000e6ed321de0a1274c1089d8c10b021a8860b1f4.png",
+   "supply": 527,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "BACc",
+   "name": "Bank of America Corporation",
+   "contract": "0xB200000000000000000000E3e784CDF88Df2959d",
+   "isin": "US0605051046",
+   "sector": "Financials",
+   "icon": "https://metadata.coinbase.com/equity_icons/fc804178a658b0272772291f6a4175f8b48d20491ca1ca2a916d253236320a5f.png",
+   "supply": 522.30188126,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "Uc",
+   "name": "Unity Software Inc.",
+   "contract": "0xB200000000000000000000902F48CBa1f39149F7",
+   "isin": "US91332U1016",
+   "sector": "Software & Cloud",
+   "icon": "https://metadata.coinbase.com/equity_icons/d75a8b2017e7ee6df912acb6b8db26f7a45fb5115d24982bc719085e6d484846.png",
+   "supply": 518,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "HUTc",
+   "name": "Hut 8 Corp.",
+   "contract": "0xb2000000000000000000006Ee1C139a723872e09",
+   "isin": "US44812J1043",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/6e5c70af1553b6d63ceba6dd136c7851ab399d2f3b9a7a7311d7b03230a36d3c.png",
+   "supply": 512,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "QNTc",
+   "name": "Quantinuum Inc.",
+   "contract": "0xb2000000000000000000003963C3bEAA3eba9bfc",
+   "isin": "US74768A1043",
+   "sector": "Diversified / Other",
+   "icon": null,
+   "supply": 445,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "PLNTc",
+   "name": "Planet Fitness, Inc.",
+   "contract": "0xb20000000000000000000011b20aebe0Bd567F1c",
+   "isin": "US72703H1014",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/945242a0379fafaf5b90854a26e21a8472432cf49771c738bf7a09c97e4cfde4.png",
+   "supply": 439,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "CAVAc",
+   "name": "CAVA Group, Inc.",
+   "contract": "0xb2000000000000000000001b6e407239EB31EDCf",
+   "isin": "US1489291021",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/df682d9b11927d20f3da75fe66373422d9144cf66d5dce5c1c1ec555a24662c4.png",
+   "supply": 433,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "AFRMc",
+   "name": "Affirm Holdings, Inc.",
+   "contract": "0xb200000000000000000000896d4cF2f1866d9bCe",
+   "isin": "US00827B1061",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/1ff7889c1181cc8f0f1320789cf3e704c4641efa56220ca4caef58a041257b18.png",
+   "supply": 413,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "ONc",
+   "name": "ON Semiconductor Corporation",
+   "contract": "0xB20000000000000000000085367ee92c15B5F613",
+   "isin": "US6821891057",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/97b1e2598368c182ec210eb422144c8c9d5953e1ca77d344b46510372a6deeac.png",
+   "supply": 400,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "TEMc",
+   "name": "Tempus AI, Inc.",
+   "contract": "0xb200000000000000000000d033253ABB1104107b",
+   "isin": "US88023B1035",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/631211a3feefc6589b5138bca342d8480b46316b85ec46cd648184f280e1adf8.png",
+   "supply": 399,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "BALLc",
+   "name": "Ball Corporation",
+   "contract": "0xb200000000000000000000747BFfA52Fe2C2510B",
+   "isin": "US0584981064",
+   "sector": "Materials",
+   "icon": "https://metadata.coinbase.com/equity_icons/3ebdeb56c8aea4c3b03f1eb73c183d0985bc7b60a96223cd602992406a78801f.png",
+   "supply": 372,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "CVNAc",
+   "name": "Carvana Co.",
+   "contract": "0xb200000000000000000000Ffb10718f880A48274",
+   "isin": "US1468691027",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9cb24c5338b007e91e2c8cf7a212e3118ed512a1fcaae86f761777f3ede05bda.png",
+   "supply": 352,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "LULUc",
+   "name": "lululemon athletica inc.",
+   "contract": "0xB200000000000000000000989dc22D3656717734",
+   "isin": "US5500211090",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/89eb90c9ddf6b9d2cb48b2c74c0304785b67da2936086aa45d49108d834a2d75.png",
+   "supply": 250,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "Wc",
+   "name": "Wayfair Inc.",
+   "contract": "0xb20000000000000000000089BC72C3E637a02AdB",
+   "isin": "US94419L1017",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/6e69d105351da355eb4b1f74b4bfd6a0a6ee157da4333c85f2da7af093068a2b.png",
+   "supply": 249,
+   "multiplier": 1,
+   "tenure": 9
+  },
+  {
+   "symbol": "NEMc",
+   "name": "Newmont Corporation",
+   "contract": "0xb2000000000000000000003AA0410688bAf4Da88",
+   "isin": "US6516391066",
+   "sector": "Materials",
+   "icon": "https://metadata.coinbase.com/equity_icons/1d110728316b75494709eb2df7c483b9f77036e869f814f46c6218e68648406e.png",
+   "supply": 245.99994377,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "TKRc",
+   "name": "The Timken Company",
+   "contract": "0xB20000000000000000000049B9fC3b3c8C9402ff",
+   "isin": "US8873891043",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/da4c3b2e87e0109357af30a85038e34e8547e252979443ea013543627074b1e5.png",
+   "supply": 245,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "ELFc",
+   "name": "e.l.f. Beauty, Inc.",
+   "contract": "0xb2000000000000000000006b7f6966EE0453E251",
+   "isin": "US26856L1035",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/9d61ba02eb2c7b9998871d3e28c5a6016da42cee433ad2890666d53d6c3d1792.png",
+   "supply": 230,
+   "multiplier": 1,
+   "tenure": 15
+  },
+  {
+   "symbol": "HTZc",
+   "name": "Hertz Global Holdings, Inc.",
+   "contract": "0xb2000000000000000000002601C5C94F435da168",
+   "isin": "US42806J7000",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/b396ed85244f93f0b85fb135c2e5090638f65393b49854637e168d77d2180020.png",
+   "supply": 225.71941499,
+   "multiplier": 1,
+   "tenure": 76
+  },
+  {
+   "symbol": "SBUXc",
+   "name": "Starbucks Corporation",
+   "contract": "0xb200000000000000000000C3dE197eAC6faA1e64",
+   "isin": "US8552441094",
+   "sector": "Consumer",
+   "icon": "https://metadata.coinbase.com/equity_icons/b29fe22f623b30ba76e583450174675953c0017b62829726ca2625212c8ba565.png",
+   "supply": 224,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "GLWc",
+   "name": "Corning Incorporated",
+   "contract": "0xB2000000000000000000008C06c1B3E7590ac982",
+   "isin": "US2193501051",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/bc39fb77c6d8120d63ecbdbd3f6e17f53c4261a0df57b64412739bdda421dcdb.png",
+   "supply": 223,
+   "multiplier": 1,
+   "tenure": 7
+  },
+  {
+   "symbol": "VSTc",
+   "name": "Vistra Corp.",
+   "contract": "0xB20000000000000000000079DC24fe2FBD09110f",
+   "isin": "US92840M1027",
+   "sector": "Diversified / Other",
+   "icon": "https://metadata.coinbase.com/equity_icons/5149ad156561c56febae1107978defb8782325f42a69ed77bdec6ba2330a5a4f.png",
+   "supply": 215,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "ARMc",
+   "name": "Arm Holdings plc",
+   "contract": "0xB20000000000000000000026215D755356E5043f",
+   "isin": "US0420682058",
+   "sector": "Semiconductors",
+   "icon": "https://metadata.coinbase.com/equity_icons/105cfffcd8a29797e3765f254e13c404b98a54279a96f7fffa7df9048bf7edff.png",
+   "supply": 202.49890308,
+   "multiplier": 1,
+   "tenure": 61
+  },
+  {
+   "symbol": "MRKc",
+   "name": "Merck & Co., Inc.",
+   "contract": "0xb200000000000000000000241fe94fe97FcBf034",
+   "isin": "US58933Y1055",
+   "sector": "Healthcare",
+   "icon": "https://metadata.coinbase.com/equity_icons/65c8a28b36993cad3be0db3fdcbf28d3ba02518d06420e2844795af154d8346f.png",
+   "supply": 190,
+   "multiplier": 1,
+   "tenure": 22
+  },
+  {
+   "symbol": "COPc",
+   "name": "ConocoPhillips",
+   "contract": "0xB200000000000000000000eC622942B76a2d3b21",
+   "isin": "US20825C1045",
+   "sector": "Energy",
+   "icon": "https://metadata.coinbase.com/equity_icons/db39e960b1865047f24db8d32fbbd88b749b15850f4d1470243fb5f990eec21b.png",
+   "supply": 182,
+   "multiplier": 1,
+   "tenure": 7
+  }
+ ],
+ "watchlist_total": 415,
+ "gainers": [
+  {
+   "symbol": "RKLBc",
+   "chg24": 4.54,
+   "price": 57.14
+  },
+  {
+   "symbol": "SNOWc",
+   "chg24": 3.32,
+   "price": 295.46
+  },
+  {
+   "symbol": "CRCLc",
+   "chg24": 3.22,
+   "price": 47.51
+  },
+  {
+   "symbol": "MSTRc",
+   "chg24": 2.56,
+   "price": 66.51
+  },
+  {
+   "symbol": "MSFTc",
+   "chg24": 2.26,
+   "price": 471.28
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "RBLXc",
+   "chg24": -18.29,
+   "price": 34.36
+  },
+  {
+   "symbol": "AAOIc",
+   "chg24": -14.76,
+   "price": 34.24
+  },
+  {
+   "symbol": "CRWVc",
+   "chg24": -11.2,
+   "price": 43.79
+  },
+  {
+   "symbol": "BEc",
+   "chg24": -8.33,
+   "price": 183.73
+  },
+  {
+   "symbol": "SNDKc",
+   "chg24": -7.23,
+   "price": 685.086
+  }
+ ],
+ "most_active": [
+  {
+   "symbol": "NVDAc",
+   "vol24": 27005957.63,
+   "price": 128.59
+  },
+  {
+   "symbol": "SNDKc",
+   "vol24": 16847092.93,
+   "price": 685.086
+  },
+  {
+   "symbol": "METAc",
+   "vol24": 12861651.43,
+   "price": 654.87
+  },
+  {
+   "symbol": "ANTc",
+   "vol24": 12572828.17,
+   "price": 115.79
+  },
+  {
+   "symbol": "AMZNc",
+   "vol24": 10642980.66,
+   "price": 257.58
+  }
+ ],
+ "method": "Score 0-100 = Liquidity + Activity + Momentum + Adoption + Fair value (20 each). Liquidity/Activity log-scaled vs universe max. Momentum = mean of 24h/6h change clamped to \u00b115%. Adoption = log supply + tenure (max 365d). Fair value = token price vs underlying share (Yahoo) + multiplier drift bonus. Research only \u2014 paper/simulated analysis, no trading.",
+ "sources": [
+  "Coinbase Tokenized Stocks API (api.coinbase.com/v1/tokenized-stocks)",
+  "DexScreener API (api.dexscreener.com)",
+  "Yahoo Finance (underlying share price)"
+ ]
+}
